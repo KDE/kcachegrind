@@ -296,7 +296,7 @@ msgstr "倾出剖析档"
 #: kcachegrind/dumpselectionbase.ui:314
 #, kde-format
 msgid "Every BBs"
-msgstr ""
+msgstr "每个基本块"
 
 #. i18n: ectx: property (text), item, widget (Q3ListView, listView3)
 #: kcachegrind/dumpselectionbase.ui:328 kcachegrind/dumpselectionbase.ui:370
@@ -676,6 +676,17 @@ msgid ""
 "regularly poll these data. Check the <b>Sync</b> option to let the dockable "
 "activate the top function in the current loaded dump.</li></ul></p>"
 msgstr ""
+"<b>分析转储</b><p>此停靠组件的上半部分显示以下目录及其所有子目录中可加载的分"
+"析转储列表：<ul><li>KCachegrind 的当前工作目录，即启动它时所在的目录，以及</"
+"li><li>配置中指定的默认分析转储目录。</li></ul>该列表按照相应转储中所分析的目"
+"标命令进行排序。</p><p>选中某个分析转储后，其相关信息会显示在停靠组件的下半部"
+"分：<ul><li><b>选项</b>：可查看该转储的被分析命令及分析选项。修改任意项后，会"
+"创建一个新的（尚不存在的）分析模板。点击<b>运行分析</b>即可在后台使用这些选项"
+"启动一次分析运行。</li><li><b>信息</b>：显示所选转储的详细信息，例如事件成本"
+"摘要以及模拟缓存的属性。</li><li><b>状态</b>：仅对当前正在进行的分析运行可"
+"用。点击<b>更新</b>可查看该运行的各项计数器，以及被分析程序中当前位置的堆栈跟"
+"踪。勾选<b>每隔</b>选项可让 KCachegrind 定期轮询这些数据。勾选<b>同步</b>选项"
+"可让停靠组件激活当前已加载转储中的顶层函数。</li></ul></p>"
 
 #: kcachegrind/toplevel.cpp:363
 #, kde-format
@@ -804,6 +815,17 @@ msgid ""
 "profiled GUI program, you can awake Callgrind e.g. by resizing a window of "
 "the program.</p>"
 msgstr ""
+"<b>强制转储</b><p>此操作会强制在当前目录中对 Callgrind 分析运行执行一次转储。"
+"在 KCachegrind 查找转储期间，该操作会保持选中状态。转储完成后，会自动重新加载"
+"当前的跟踪数据。如果该跟踪数据来自正在运行的 Callgrind，则新创建的跟踪部分也"
+"会被一并加载。</p><p>强制转储会创建一个名为“callgrind.cmd”的文件，并每秒检查"
+"一次该文件是否存在。正在运行的 Callgrind 会检测到这个文件，转储一部分跟踪数"
+"据，然后删除“callgrind.cmd”。KCachegrind 检测到该文件被删除后，就会执行重新加"
+"载。如果此时<em>没有</em> Callgrind 在运行，可再次点击“强制转储”以取消转储请"
+"求。这会自行删除“callgrind.cmd”，并停止轮询新的转储。</p><p>注意：Callgrind "
+"运行<em>仅</em>在活跃运行几毫秒时（即<em>非</em>休眠状态下）才会检测"
+"到“callgrind.cmd”的存在。提示：对于被分析的 GUI 程序，您可以通过调整程序窗口"
+"大小等方式来唤醒 Callgrind。</p>"
 
 #: kcachegrind/toplevel.cpp:470
 #, kde-format
@@ -877,6 +899,13 @@ msgid ""
 "table></ul><p>(*) Only if function grouping is switched on (e.g. ELF object "
 "grouping).</p>"
 msgstr ""
+"<b>显示相对于父项的百分比成本</b><p>如果关闭此选项，百分比成本将始终相对于当"
+"前浏览的分析部分的总成本来显示。开启此选项后，所显示成本项的百分比成本将相对"
+"于其父成本项。</p><ul><table><tr><td><b>成本类型</b></td><td><b>父成本</b></"
+"td></tr><tr><td>函数累计</td><td>总计</td></tr><tr><td>函数自身</td><td>函数"
+"组 (*) / 总计</td></tr><tr><td>调用</td><td>函数包含</td></tr><tr><td>源代码"
+"行</td><td>函数包含</td></tr></table></ul><p>(*) 仅在开启函数分组时生效（例"
+"如 ELF 对象分组）。</p>"
 
 #: kcachegrind/toplevel.cpp:548
 #, kde-format
@@ -897,6 +926,12 @@ msgid ""
 "often will lead to huge false cycles, making the analysis impossible; "
 "therefore, there is the option to switch this off.</p>"
 msgstr ""
+"<b>检测递归循环</b><p>如果关闭此选项，当发生递归调用时，树状图绘制将显示为黑"
+"色区域，而不是无限绘制递归结构。请注意，黑色区域的大小往往是不准确的，因为在"
+"递归循环内部无法确定调用的成本；不过，对于假循环而言，误差很小（参见文档）。"
+"</p><p>处理循环的正确方法是检测它们，并将一个循环中的所有函数折叠为一个人工函"
+"数，选中此选项时就会执行这一操作。遗憾的是，对于 GUI 应用程序，这往往会导致巨"
+"大的假循环，使分析无法进行；因此，提供了关闭此功能的选项。</p>"
 
 #: kcachegrind/toplevel.cpp:567
 #, kde-format
@@ -917,6 +952,10 @@ msgid ""
 "p><p>In this mode, you can hover the mouse pointer over the activated symbol "
 "label to show a tooltip with the unabbreviated symbol.</p>"
 msgstr ""
+"<b>隐藏 C++ 符号中的模板参数</b><p>如果开启此选项，所有显示的符号都会隐藏其中"
+"的 C++ 模板参数，仅显示 &lt;&gt;，而不显示可能嵌套的模板参数。</p><p>在此模式"
+"下，您可以将鼠标指针悬停在已激活的符号标签上，通过工具提示查看未缩写的完整符"
+"号。</p>"
 
 #: kcachegrind/toplevel.cpp:586
 #, kde-format
