@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kdesdk-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-03 00:48+0000\n"
-"PO-Revision-Date: 2026-11-23 18:13+0300\n"
+"PO-Revision-Date: 2026-12-30 00:49+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -164,7 +164,7 @@ msgstr "Öge / İlişkili Kaynak Tabanı"
 #: kcachegrind/toplevel.cpp:508
 #, kde-format
 msgid "Profile Dumps"
-msgstr "Profili Dök"
+msgstr "Profil Dökümleri"
 
 #. i18n: ectx: property (text), widget (Q3ListView, listView1)
 #: kcachegrind/dumpselectionbase.ui:24
@@ -219,7 +219,7 @@ msgstr "Değer"
 #: kcachegrind/dumpselectionbase.ui:133
 #, kde-format
 msgid "Trace"
-msgstr "İzle"
+msgstr "İz"
 
 #. i18n: ectx: property (text), item, widget (Q3ListView, listView3)
 #. i18n: ectx: property (text), item, widget (Q3ListView, listView4_3)
@@ -456,7 +456,7 @@ msgstr "Temel Bloklar"
 #: kcachegrind/dumpselectionbase.ui:716
 #, kde-format
 msgid "Calls"
-msgstr "Çağırmalar"
+msgstr "Çağrılar"
 
 #. i18n: ectx: property (text), item, widget (Q3ListView, listView4_3)
 #: kcachegrind/dumpselectionbase.ui:758
@@ -486,7 +486,7 @@ msgstr "İşlevler"
 #: kcachegrind/dumpselectionbase.ui:814
 #, kde-format
 msgid "Contexts"
-msgstr "İçerikler"
+msgstr "Bağlamlar"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4)
 #: kcachegrind/dumpselectionbase.ui:845
@@ -510,7 +510,7 @@ msgstr "#"
 #: kcachegrind/dumpselectionbase.ui:876
 #, kde-format
 msgid "Incl."
-msgstr "İçerir."
+msgstr "Kaps."
 
 #. i18n: ectx: property (text), widget (Q3ListView, listView7)
 #: kcachegrind/dumpselectionbase.ui:887
@@ -552,7 +552,7 @@ msgstr "İletiler"
 #: kcachegrind/dumpselectionbase.ui:985
 #, kde-format
 msgid "Kill Run"
-msgstr "Çakıştırmayı Sonlandır"
+msgstr "Çalıştırmayı Sonlandır"
 
 #. i18n: ectx: property (text), widget (QPushButton, pushButton8)
 #: kcachegrind/dumpselectionbase.ui:1008
@@ -894,7 +894,7 @@ msgstr "Rıhtımlanabilir Profil Dökümlerini Göster/Sakla"
 #: kcachegrind/toplevel.cpp:516
 #, kde-format
 msgid "Relative"
-msgstr "Değişken"
+msgstr "Göreceli"
 
 #: kcachegrind/toplevel.cpp:518
 #, kde-format
@@ -904,12 +904,12 @@ msgstr "Mutlak değil de göreceli maliyetleri göster"
 #: kcachegrind/toplevel.cpp:524
 #, kde-format
 msgid "Relative to Parent"
-msgstr "Göreceliden Üste doğru"
+msgstr "Üst Ögeye Göreceli"
 
 #: kcachegrind/toplevel.cpp:527
 #, kde-format
 msgid "Show percentage costs relative to parent"
-msgstr "Yüzdesel maliyeti göreceli olarak üste doğru göster"
+msgstr "Maliyet yüzdelerini üst ögeye göre göster"
 
 #: kcachegrind/toplevel.cpp:531
 #, kde-format
@@ -925,20 +925,20 @@ msgid ""
 "table></ul><p>(*) Only if function grouping is switched on (e.g. ELF object "
 "grouping).</p>"
 msgstr ""
-"<b>Yüzdesel maliyeti göreceli olarak üste doğru göster</b><p>Eğer bu anahtar "
-"kapalı ise oransal maliyet herzaman mevcut gösterilen profil parçasının/"
+"<b>Maliyet yüzdelerini üst ögeye göre göster</b><p>Eğer bu anahtar kapalı "
+"ise oransal maliyet her zaman mevcut gösterilen profil parçasının/"
 "parçalarının toplam maliyetine ilişkili olarak gösterilir. Bu seçeneği açmak "
 "oransal maliyeti üst ögenin maliyeti ile ilişkilendirir.</"
 "p><ul><table><tr><td><b>Maliyet Türü</b></td><td><b>Üstün Maliyeti</b></td></"
 "tr><tr><td>Kümülatif İşlev</td><td>Toplam</td></tr><tr><td>İşlevin Kendisi</"
-"td><td>İşlev Grubu (*)/ Toplam</td></tr><tr><td>Çağrı</td><td>Dahili İşlev</"
-"td></tr><tr><td>Kaynak Satırı</td><td>Dahili İşlev</td></tr></table></"
+"td><td>İşlev Grubu (*)/ Toplam</td></tr><tr><td>Çağrı</td><td>Dâhilî İşlev</"
+"td></tr><tr><td>Kaynak Satırı</td><td>Dâhilî İşlev</td></tr></table></"
 "ul><p>(*) Yalnızca işlev gruplama açıksa (örn. ELF nesne gruplama)</p>"
 
 #: kcachegrind/toplevel.cpp:548
 #, kde-format
 msgid "Cycle Detection"
-msgstr "Döngü Denetimi"
+msgstr "Döngü Algılama"
 
 #: kcachegrind/toplevel.cpp:551
 #, kde-format
@@ -992,7 +992,7 @@ msgstr ""
 #: kcachegrind/toplevel.cpp:586
 #, kde-format
 msgid "&Up"
-msgstr "&Yukaru"
+msgstr "&Yukarı"
 
 #: kcachegrind/toplevel.cpp:595
 #, kde-format
@@ -1054,7 +1054,7 @@ msgstr "(Gruplandırma Yok)"
 #: kcachegrind/toplevel.cpp:684
 #, kde-format
 msgid "Split"
-msgstr "Ayır"
+msgstr "Böl"
 
 #: kcachegrind/toplevel.cpp:687
 #, kde-format
@@ -1069,18 +1069,18 @@ msgstr "Yatay Böl"
 #: kcachegrind/toplevel.cpp:696
 #, kde-format
 msgid "Change Split Orientation when main window is split."
-msgstr "Ana pencere bölünmüş olduğunda Bölünmüş Konumu Değiştir."
+msgstr "Ana pencere bölündüğünde bölme yönünü değiştir."
 
 #: kcachegrind/toplevel.cpp:890
 #, kde-format
 msgid "Select Callgrind Profile Data"
-msgstr "Callgrind Profil Verilerini Çağır"
+msgstr "Callgrind Profil Verisini Seç"
 
 #: kcachegrind/toplevel.cpp:892 kcachegrind/toplevel.cpp:960
 #, kde-format
 msgid "Callgrind Profile Data (cachegrind.out* callgrind.out*);;All Files (*)"
 msgstr ""
-"Çağrı Izgarası Profil Verisi (cachegrid.out* callgrid.out*);;Tüm Dosyalar (*)"
+"Callgrind profil verisi (cachegrind.out* callgrind.out*);;Tüm dosyalar (*)"
 
 #: kcachegrind/toplevel.cpp:920 kcachegrind/toplevel.cpp:949
 #, kde-format
@@ -1144,7 +1144,7 @@ msgstr "Hiç profil veri dosyası yüklenmedi."
 #: kcachegrind/toplevel.cpp:1822
 #, kde-format
 msgid "Total %1 Cost: %2"
-msgstr "Toplam %1 Değer: %2"
+msgstr "Toplam %1, Maliyet: %2"
 
 #: kcachegrind/toplevel.cpp:1834
 #, kde-format

@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kdesdk-kde4\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2016-11-18 02:14+0000\n"
-"PO-Revision-Date: 2026-12-05 20:49+0300\n"
+"PO-Revision-Date: 2026-12-30 00:50+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Qt-Contexts: true\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: libcore/cachegrindloader.cpp:135
 msgctxt "QObject|"
@@ -31,17 +31,17 @@ msgstr ""
 #: libcore/context.cpp:60
 msgctxt "ProfileContext|"
 msgid "Invalid Context"
-msgstr "Geçersiz İçerik"
+msgstr "Geçersiz Bağlam"
 
 #: libcore/context.cpp:61
 msgctxt "ProfileContext|"
 msgid "Unknown Context"
-msgstr "Bilinmeyen İçerik"
+msgstr "Bilinmeyen Bağlam"
 
 #: libcore/context.cpp:62
 msgctxt "ProfileContext|"
 msgid "Part Source Line"
-msgstr "Kısmi Kaynak Satır"
+msgstr "Parça Kaynak Satırı"
 
 #: libcore/context.cpp:63
 msgctxt "ProfileContext|"
@@ -51,7 +51,7 @@ msgstr "Kaynak Satır"
 #: libcore/context.cpp:64
 msgctxt "ProfileContext|"
 msgid "Part Line Call"
-msgstr "Kısmı Çizgi Çağrısı"
+msgstr "Parça Satır Çağrısı"
 
 #: libcore/context.cpp:65
 msgctxt "ProfileContext|"
@@ -61,17 +61,17 @@ msgstr "Satır Çağrısı"
 #: libcore/context.cpp:66
 msgctxt "ProfileContext|"
 msgid "Part Jump"
-msgstr "Kısmi Atla"
+msgstr "Parça Atlaması"
 
 #: libcore/context.cpp:67
 msgctxt "ProfileContext|"
 msgid "Jump"
-msgstr "Atla"
+msgstr "Atlama"
 
 #: libcore/context.cpp:68
 msgctxt "ProfileContext|"
 msgid "Part Instruction"
-msgstr "Kısmi Yönerge"
+msgstr "Parça Yönergesi"
 
 #: libcore/context.cpp:69
 msgctxt "ProfileContext|"
@@ -81,7 +81,7 @@ msgstr "Yönerge"
 #: libcore/context.cpp:70
 msgctxt "ProfileContext|"
 msgid "Part Instruction Jump"
-msgstr "Kısmi Yönerge Atlaması"
+msgstr "Parça Yönerge Atlaması"
 
 #: libcore/context.cpp:71
 msgctxt "ProfileContext|"
@@ -91,7 +91,7 @@ msgstr "Yönerge Atlaması"
 #: libcore/context.cpp:72
 msgctxt "ProfileContext|"
 msgid "Part Instruction Call"
-msgstr "Kısmi Yönerge Çağrısı"
+msgstr "Parça Yönerge Çağrısı"
 
 #: libcore/context.cpp:73
 msgctxt "ProfileContext|"
@@ -101,7 +101,7 @@ msgstr "Yönerge Çağrısı"
 #: libcore/context.cpp:74
 msgctxt "ProfileContext|"
 msgid "Part Call"
-msgstr "Kısmı Çağrı"
+msgstr "Parça Çağrısı"
 
 #: libcore/context.cpp:75
 msgctxt "ProfileContext|"
@@ -111,7 +111,7 @@ msgstr "Çağrı"
 #: libcore/context.cpp:76
 msgctxt "ProfileContext|"
 msgid "Part Function"
-msgstr "Kısmi İşlev"
+msgstr "Parça İşlevi"
 
 #: libcore/context.cpp:77
 msgctxt "ProfileContext|"
@@ -131,7 +131,7 @@ msgstr "İşlev Döngüsü"
 #: libcore/context.cpp:80
 msgctxt "ProfileContext|"
 msgid "Part Class"
-msgstr "Kısmi Sınıf"
+msgstr "Parça Sınıfı"
 
 #: libcore/context.cpp:81
 msgctxt "ProfileContext|"
@@ -141,7 +141,7 @@ msgstr "Sınıf"
 #: libcore/context.cpp:82
 msgctxt "ProfileContext|"
 msgid "Part Source File"
-msgstr "Kaynak Dosya Kısmı"
+msgstr "Parça Kaynak Dosyası"
 
 #: libcore/context.cpp:83
 msgctxt "ProfileContext|"
@@ -151,7 +151,7 @@ msgstr "Kaynak Dosya"
 #: libcore/context.cpp:84
 msgctxt "ProfileContext|"
 msgid "Part ELF Object"
-msgstr "ELF Nesnesi Kısmı"
+msgstr "Parça ELF Nesnesi"
 
 #: libcore/context.cpp:85
 msgctxt "ProfileContext|"
@@ -161,7 +161,7 @@ msgstr "ELF Nesnesi"
 #: libcore/context.cpp:86
 msgctxt "ProfileContext|"
 msgid "Profile Part"
-msgstr "Profil Kısmı"
+msgstr "Profil Parçası"
 
 #: libcore/context.cpp:87
 msgctxt "ProfileContext|"
@@ -189,7 +189,7 @@ msgstr "(bilinmeyen)"
 #: libcore/globalconfig.cpp:77
 msgctxt "QObject|"
 msgid "Instruction Fetch"
-msgstr "Yönergeyi Getir"
+msgstr "Yönerge Getirme"
 
 #: libcore/globalconfig.cpp:78
 msgctxt "QObject|"
@@ -204,7 +204,7 @@ msgstr "Veri Yazma Erişimi"
 #: libcore/globalconfig.cpp:80
 msgctxt "QObject|"
 msgid "L1 Instr. Fetch Miss"
-msgstr "L1 Yönergesi Getirme Kaybı"
+msgstr "L1 Yönerge Getirme Iskası"
 
 #: libcore/globalconfig.cpp:81
 msgctxt "QObject|"
@@ -219,7 +219,7 @@ msgstr "L1 Veri Yazma Iskası"
 #: libcore/globalconfig.cpp:83
 msgctxt "QObject|"
 msgid "L2 Instr. Fetch Miss"
-msgstr "L2 Yönergesi Getirme Kaybı"
+msgstr "L2 Yönerge Getirme Iskası"
 
 #: libcore/globalconfig.cpp:84
 msgctxt "QObject|"
@@ -234,7 +234,7 @@ msgstr "L2 Veri Yazma Iskası"
 #: libcore/globalconfig.cpp:86
 msgctxt "QObject|"
 msgid "LL Instr. Fetch Miss"
-msgstr "LL Yönergesi Getirme Kaybı"
+msgstr "LL Yönerge Getirme Iskası"
 
 #: libcore/globalconfig.cpp:87
 msgctxt "QObject|"
@@ -249,42 +249,42 @@ msgstr "LL Veri Yazma Iskası"
 #: libcore/globalconfig.cpp:89
 msgctxt "QObject|"
 msgid "L1 Miss Sum"
-msgstr "L1 Iska Özeti"
+msgstr "L1 Iska Toplamı"
 
 #: libcore/globalconfig.cpp:90
 msgctxt "QObject|"
 msgid "L2 Miss Sum"
-msgstr "L2 Iska Özeti"
+msgstr "L2 Iska Toplamı"
 
 #: libcore/globalconfig.cpp:91
 msgctxt "QObject|"
 msgid "Last-level Miss Sum"
-msgstr "Son Düzeyin Iska Özeti"
+msgstr "Son Düzey Iska Toplamı"
 
 #: libcore/globalconfig.cpp:92
 msgctxt "QObject|"
 msgid "Indirect Branch"
-msgstr "Dolayı Dallanma"
+msgstr "Dolaylı Dallanma"
 
 #: libcore/globalconfig.cpp:93
 msgctxt "QObject|"
 msgid "Mispredicted Ind. Branch"
-msgstr "Yanlış Tahminlenmiş Gösterme Dalı"
+msgstr "Yanlış Tahmin Edilen Dolaylı Dallanma"
 
 #: libcore/globalconfig.cpp:94
 msgctxt "QObject|"
 msgid "Conditional Branch"
-msgstr "Koşullı Dallanma"
+msgstr "Koşullu Dallanma"
 
 #: libcore/globalconfig.cpp:95
 msgctxt "QObject|"
 msgid "Mispredicted Cond. Branch"
-msgstr "Yanlış Tahminlenmiş Koşul Dalı"
+msgstr "Yanlış Tahmin Edilen Koşullu Dallanma"
 
 #: libcore/globalconfig.cpp:96
 msgctxt "QObject|"
 msgid "Mispredicted Branch"
-msgstr "Yanlış Tahminlenmiş Dal"
+msgstr "Yanlış Tahmin Edilen Dallanma"
 
 #: libcore/globalconfig.cpp:97
 msgctxt "QObject|"
@@ -309,7 +309,7 @@ msgstr "Kullanıcı Süresi"
 #: libcore/globalconfig.cpp:101
 msgctxt "QObject|"
 msgid "Cycle Estimation"
-msgstr "Döngü Tahmini"
+msgstr "Çevrim Tahmini"
 
 #: libcore/tracedata.cpp:1245
 msgctxt "QObject|"
@@ -478,7 +478,7 @@ msgstr "Derinlik 0"
 #: libviews/callgraphview.cpp:2787 libviews/callgraphview.cpp:2827
 msgctxt "CallGraphView|"
 msgid "max. 1"
-msgstr "en fazla 10"
+msgstr "en fazla 1"
 
 #: libviews/callgraphview.cpp:2788 libviews/callgraphview.cpp:2828
 msgctxt "CallGraphView|"
@@ -695,7 +695,7 @@ msgstr "Uzun"
 #: libviews/callgraphview.cpp:3128
 msgctxt "CallGraphView|"
 msgid "Export Graph As Image"
-msgstr "Grafiği Dışa Görsel Olarak Aktar"
+msgstr "Grafiği Görsel Olarak Dışa Aktar"
 
 #: libviews/callgraphview.cpp:3130
 msgctxt "CallGraphView|"
@@ -749,7 +749,7 @@ msgid ""
 "function; its size tries to be proportional to the cost spent therein while "
 "the active function is running (however, there are drawing constraints).</p>"
 msgstr ""
-"<b>Çağrıcı Haritası</b><p>Bu grafik, geçerli etkinleştirilmiş işlevin tüm "
+"<b>Çağrı Haritası</b><p>Bu grafik, geçerli etkinleştirilmiş işlevin tüm "
 "çağrılanlarının iç içe geçmiş hiyerarşik bir grafiğini gösterir. Her bir "
 "renklendirilmiş dörtgen bir işlevi yansıtır; boyutu, etkin işlev çalışırken "
 "harcanan maliyete oranla büyüktür veya küçüktür (çizerken kısıtlamalar "
@@ -823,18 +823,18 @@ msgstr "“%1” (%2) için Derinlik"
 #, qt-format
 msgctxt "CallMapView|"
 msgid "Decrement Depth (to %1)"
-msgstr "Derinliği Azaltma (%1 değerine)"
+msgstr "Derinliği Azalt (%1)"
 
 #: libviews/callmapview.cpp:187
 #, qt-format
 msgctxt "CallMapView|"
 msgid "Increment Depth (to %1)"
-msgstr "Derinliği Artırma (%1 değerine)"
+msgstr "Derinliği Artır (%1)"
 
 #: libviews/callmapview.cpp:213
 msgctxt "CallMapView|"
 msgid "Stop at Function"
-msgstr "İşlevi Burada Durdur"
+msgstr "Bu İşlevde Dur"
 
 #: libviews/callmapview.cpp:214
 msgctxt "CallMapView|"
@@ -844,12 +844,12 @@ msgstr "İşlev Sınırı Yok"
 #: libviews/callmapview.cpp:257
 msgctxt "CallMapView|"
 msgid "Stop at Area"
-msgstr "Bu Alanda Durdur"
+msgstr "Bu Alanda Dur"
 
 #: libviews/callmapview.cpp:258
 msgctxt "CallMapView|"
 msgid "No Area Limit"
-msgstr "Alan Limiti Yok"
+msgstr "Alan Sınırı Yok"
 
 #: libviews/callmapview.cpp:260
 msgctxt "CallMapView|"
@@ -881,13 +881,13 @@ msgstr "“%1” (%2) Alanı"
 #, qt-format
 msgctxt "CallMapView|"
 msgid "Double Area Limit (to %1)"
-msgstr "Çift Alan Limiti (%1 kadar)"
+msgstr "Alan Sınırını İkiye Katla (%1)"
 
 #: libviews/callmapview.cpp:277
 #, qt-format
 msgctxt "CallMapView|"
 msgid "Half Area Limit (to %1)"
-msgstr "Yarım Alan Sınırı (%1 kadar)"
+msgstr "Alan Sınırını Yarıya İndir (%1)"
 
 #: libviews/callmapview.cpp:327
 msgctxt "CallMapView|"
@@ -897,7 +897,7 @@ msgstr "Görselleştirme"
 #: libviews/callmapview.cpp:328
 msgctxt "CallMapView|"
 msgid "Split Direction"
-msgstr "Yönü Böl"
+msgstr "Bölme Yönü"
 
 #: libviews/callmapview.cpp:331
 msgctxt "CallMapView|"
@@ -1046,7 +1046,7 @@ msgid ""
 "information panel. If there are two panels (Split mode), the function of the "
 "other panel is changed instead.</p>"
 msgstr ""
-"<b>Doğrudan Arananların Listesi</b><p>Bu liste, mevcut seçili kişi "
+"<b>Doğrudan Çağrılanların Listesi</b><p>Bu liste, mevcut seçili işlev "
 "tarafından doğrudan çağrılan tüm işlevleri, bir çağrı sayısı ve seçilen "
 "işlevden çağrılırken bu işlevde harcanan maliyetle birlikte gösterir.</p "
 "><p>Bir işlev seçmek, onu bu bilgi panelinden geçerli seçili yapar. İki "
@@ -1344,7 +1344,7 @@ msgstr[1] "(%n işlev atlandı)"
 #: libviews/coverageview.cpp:37
 msgctxt "CoverageView|"
 msgid "Incl."
-msgstr "İçern."
+msgstr "Kaps."
 
 #: libviews/coverageview.cpp:40 libviews/coverageview.cpp:47
 msgctxt "CoverageView|"
@@ -1364,7 +1364,7 @@ msgstr "Çağrıcı"
 #: libviews/coverageview.cpp:46
 msgctxt "CoverageView|"
 msgid "Self"
-msgstr "Kendi"
+msgstr "Öz"
 
 #: libviews/coverageview.cpp:48
 msgctxt "CoverageView|"
@@ -1374,7 +1374,7 @@ msgstr "Çağrıyor"
 #: libviews/coverageview.cpp:49
 msgctxt "CoverageView|"
 msgid "Callee"
-msgstr "Çağıran"
+msgstr "Çağrılan"
 
 #: libviews/coverageview.cpp:84
 msgctxt "CoverageView|"
@@ -1429,7 +1429,7 @@ msgid ""
 "selected one of this information panel. If there are two panels (Split "
 "mode), the function of the other panel is changed instead.</p>"
 msgstr ""
-"<b>Tüm Arananların Listesi</b><p>Bu liste, mevcut seçili kişi tarafından "
+"<b>Tüm Çağrılanların Listesi</b><p>Bu liste, mevcut seçili işlev tarafından "
 "çağrılan tüm işlevleri, doğrudan veya yığın üzerinde birkaç işlevle birlikte "
 "gösterir; artı bir işlevin sayısı <em>Mesafe</em> olarak adlandırılır "
 "(örneğin, A,B,C işlevi için A, B’yi ve B, C’yi çağırdığında A’dan C’ye bir "
@@ -1463,12 +1463,12 @@ msgstr "Olay Türü"
 #: libviews/eventtypeview.cpp:38
 msgctxt "EventTypeView|"
 msgid "Incl."
-msgstr "İçern."
+msgstr "Kaps."
 
 #: libviews/eventtypeview.cpp:39
 msgctxt "EventTypeView|"
 msgid "Self"
-msgstr "Kendi"
+msgstr "Öz"
 
 #: libviews/eventtypeview.cpp:40
 msgctxt "EventTypeView|"
@@ -1489,7 +1489,7 @@ msgid ""
 "of costs shown all over KCachegrind to be the selected one.</p>"
 msgstr ""
 "<b>Maliyet Türleri Listesi</b><p>Bu liste tüm kullanılabilir maliyet "
-"türlerini ve o maliyet türü için seçili işlevin öz/içeren maliyetini "
+"türlerini ve o maliyet türü için seçili işlevin öz/kapsayıcı maliyetini "
 "gösterir.</p><p>Listeden bir maliyet türü seçerek, KCacheGrind bünyesinde "
 "gösterilen maliyet türlerini seçilenle değiştirirsiniz.</p>"
 
@@ -1543,12 +1543,12 @@ msgstr "Yeni Olay Türü %1"
 #: libviews/functionlistmodel.cpp:45
 msgctxt "FunctionListModel|"
 msgid "Incl."
-msgstr "İçern."
+msgstr "Kaps."
 
 #: libviews/functionlistmodel.cpp:46
 msgctxt "FunctionListModel|"
 msgid "Self"
-msgstr "Kendi"
+msgstr "Öz"
 
 #: libviews/functionlistmodel.cpp:47
 msgctxt "FunctionListModel|"
@@ -1589,7 +1589,7 @@ msgstr "Arama Sorgusu"
 #: libviews/functionselection.cpp:116
 msgctxt "FunctionSelection|"
 msgid "Self"
-msgstr "Kendi"
+msgstr "Öz"
 
 #: libviews/functionselection.cpp:116
 msgctxt "FunctionSelection|"
@@ -1847,7 +1847,7 @@ msgstr "Var olan komut tarafından kullanılan ELF nesnesini kontrol et."
 #, qt-format
 msgctxt "QObject|"
 msgid "Profile Part %1"
-msgstr "Profil Bölümü: %1"
+msgstr "Profil Parçası %1"
 
 #: libviews/partgraph.cpp:212
 msgctxt "QObject|"
@@ -1857,7 +1857,7 @@ msgstr "(iz yok)"
 #: libviews/partgraph.cpp:215
 msgctxt "QObject|"
 msgid "(no part)"
-msgstr "(kısım yok)"
+msgstr "(parça yok)"
 
 #: libviews/partlistitem.cpp:39
 msgctxt "QObject|"
@@ -1867,7 +1867,7 @@ msgstr "(hiçbiri)"
 #: libviews/partselection.cpp:48
 msgctxt "PartSelection|"
 msgid "Parts Overview"
-msgstr "Bölümlere Genel Bakış"
+msgstr "Parçalara Genel Bakış"
 
 #: libviews/partselection.cpp:61
 msgctxt "PartSelection|A thing's name"
@@ -1882,7 +1882,7 @@ msgstr "Maliyet"
 #: libviews/partselection.cpp:69
 msgctxt "PartSelection|"
 msgid "(no trace parts)"
-msgstr "(kısımların izleri yok)"
+msgstr "(iz parçası yok)"
 
 #: libviews/partselection.cpp:96
 msgctxt "PartSelection|"
@@ -1902,7 +1902,7 @@ msgid ""
 "smaller rectangles to show the costs of its callees.</li></ul></p>"
 msgstr ""
 "<b>Parçalara Genel Bakış</b><p>Bir profil çalıştırmasından birkaç profil "
-"veri dosyası olduğunda, izleme birden çok izleme bölümünden oluşur. İz Kısım "
+"veri dosyası olduğunda, izleme birden çok iz parçasından oluşur. İz Parçası "
 "Genel Görünümü, bunları yürütme zamanında yatay olarak sıralanmış olarak "
 "gösterir; dikdörtgen boyutları, parçalarda harcanan toplam maliyetle "
 "orantılıdır. Gösterilen tüm maliyetleri yalnızca bu parçalarla sınırlamak "
@@ -1912,7 +1912,7 @@ msgstr ""
 "gruplara ayrıldığını görüyorsunuz. Örneğin. ELF nesne grupları seçilirse, "
 "kullanılan her ELF nesnesi (paylaşılan kitaplık veya yürütülebilir dosya) "
 "için burada harcanan maliyete göre boyutlandırılmış renkli dikdörtgenler "
-"görürsünüz.</li><li>Aranan: Geçerli seçili ögenin dahil maliyetini gösteren "
+"görürsünüz.</li><li>Aranan: Geçerli seçili ögenin dâhil maliyetini gösteren "
 "bir dikdörtgen izleme kısmındaki işlev gösterilir. Bu, arananların "
 "maliyetlerini göstermek için daha küçük dikdörtgenlere bölünmüştür.</li></"
 "ul></p>"
@@ -1921,7 +1921,7 @@ msgstr ""
 #, qt-format
 msgctxt "PartSelection|"
 msgid "Profile Part Overview: Current is '%1'"
-msgstr "Profil Kısmı Genel Görünümü: Geçerli: “%1”"
+msgstr "Profil Parçalarına Genel Bakış: Geçerli: “%1”"
 
 #: libviews/partselection.cpp:337
 #, qt-format
@@ -1938,22 +1938,22 @@ msgstr "“%1” ögesini Seç"
 #: libviews/partselection.cpp:344
 msgctxt "PartSelection|"
 msgid "Select All Parts"
-msgstr "Tüm Kısımları Seç"
+msgstr "Tüm Parçaları Seç"
 
 #: libviews/partselection.cpp:345
 msgctxt "PartSelection|"
 msgid "Visible Parts"
-msgstr "Görünen Kısımlar"
+msgstr "Görünen Parçalar"
 
 #: libviews/partselection.cpp:346
 msgctxt "PartSelection|"
 msgid "Hide Selected Parts"
-msgstr "Seçilen Kısımları Gizle"
+msgstr "Seçilen Parçaları Gizle"
 
 #: libviews/partselection.cpp:347
 msgctxt "PartSelection|"
 msgid "Show Hidden Parts"
-msgstr "Gizli Kısımları Göster"
+msgstr "Gizli Parçaları Göster"
 
 #: libviews/partselection.cpp:361
 #, qt-format
@@ -1969,7 +1969,7 @@ msgstr "Görselleştirme"
 #: libviews/partselection.cpp:371
 msgctxt "PartSelection|"
 msgid "Partitioning Mode"
-msgstr "Bölüntüleme Yöntemi"
+msgstr "Bölüntüleme Kipi"
 
 #: libviews/partselection.cpp:373
 msgctxt "PartSelection|"
@@ -2034,17 +2034,17 @@ msgstr "(hiç iz yüklenmedi)"
 #: libviews/partview.cpp:37
 msgctxt "PartView|"
 msgid "Profile Part"
-msgstr "Profil Kısımı"
+msgstr "Profil Parçası"
 
 #: libviews/partview.cpp:38
 msgctxt "PartView|"
 msgid "Incl."
-msgstr "İçern."
+msgstr "Kaps."
 
 #: libviews/partview.cpp:39
 msgctxt "PartView|"
 msgid "Self"
-msgstr "Kendi"
+msgstr "Öz"
 
 #: libviews/partview.cpp:40
 msgctxt "PartView|"
@@ -2074,10 +2074,10 @@ msgid ""
 "p><p>Note that the list is hidden if only one trace part is loaded.</p>"
 msgstr ""
 "<b>İz Parçası Listesi</b><p>Bu liste, yüklenen izin tüm iz parçalarını "
-"gösterir. Her parça için parçada harcanan mevcut seçili fonksiyonun kendi/"
-"dahil maliyeti gösterilir; yüzde maliyetleri her zaman <em>parçanın</em> "
-"toplam maliyetine göredir (İzleme Parçasına Genel Bakış’ta olduğu gibi tüm "
-"iz için değil). Ayrıca, izleme bölümünün içindeki geçerli işleve gelen/gelen "
+"gösterir. Her parça için parçada harcanan mevcut seçili işlevin öz/kapsayıcı "
+"maliyeti gösterilir; yüzde maliyetleri her zaman <em>parçanın</em> toplam "
+"maliyetine göredir (İzleme Parçasına Genel Bakış’ta olduğu gibi tüm iz için "
+"değil). Ayrıca, izleme bölümünün içindeki geçerli işleve gelen/gelen "
 "çağrılar da gösterilir.</p><p>Listeden bir veya daha fazla izleme parçası "
 "seçildiğinde, KCachegrind’in tamamında gösterilen maliyetler yalnızca seçili "
 "parça(lar). Liste seçimi gösterilmiyorsa aslında tüm izleme parçaları örtülü "
@@ -2285,7 +2285,7 @@ msgstr "Sol Alt"
 #: libviews/tabview.cpp:119
 msgctxt "TabBar|"
 msgid "Move Area To"
-msgstr "Seçilen Bölgeyi Taşı"
+msgstr "Alanı Taşı"
 
 #: libviews/tabview.cpp:122
 msgctxt "TabBar|"
@@ -2345,7 +2345,7 @@ msgstr "Tüm Çağrıcılar"
 #: libviews/tabview.cpp:376
 msgctxt "TabView|"
 msgid "Callee Map"
-msgstr "Çağrıcı Haritası"
+msgstr "Çağrılan Haritası"
 
 #: libviews/tabview.cpp:379
 msgctxt "TabView|"
@@ -2360,7 +2360,7 @@ msgstr "Denetim Akışı Grafiği"
 #: libviews/tabview.cpp:383
 msgctxt "TabView|"
 msgid "Parts"
-msgstr "Bölümler"
+msgstr "Parçalar"
 
 #: libviews/tabview.cpp:384
 msgctxt "TabView|"
@@ -2375,7 +2375,7 @@ msgstr "Çağrı Grafiği"
 #: libviews/tabview.cpp:388
 msgctxt "TabView|"
 msgid "All Callees"
-msgstr "Tüm Çağrıcılar"
+msgstr "Tüm Çağrılanlar"
 
 #: libviews/tabview.cpp:389
 msgctxt "TabView|"
