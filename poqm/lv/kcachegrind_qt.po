@@ -1,0 +1,2473 @@
+# Latvian translation for kcachegrind.
+# This file is distributed under the same license as the kcachegrind package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcachegrind\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+"X-Qt-Contexts: true\n"
+
+#: libcore/cachegrindloader.cpp:135
+msgctxt "QObject|"
+msgid "Import filter for Cachegrind/Callgrind generated profile data files"
+msgstr "Importa filtrs Cachegrind/Callgrind ģenerētām profila datu datnēm"
+
+#: libcore/context.cpp:60
+msgctxt "ProfileContext|"
+msgid "Invalid Context"
+msgstr "Nederīgs konteksts"
+
+#: libcore/context.cpp:61
+msgctxt "ProfileContext|"
+msgid "Unknown Context"
+msgstr "Nezināms konteksts"
+
+#: libcore/context.cpp:62
+msgctxt "ProfileContext|"
+msgid "Part Source Line"
+msgstr "Daļas pirmkoda rinda"
+
+#: libcore/context.cpp:63
+msgctxt "ProfileContext|"
+msgid "Source Line"
+msgstr "Pirmkoda rinda"
+
+#: libcore/context.cpp:64
+msgctxt "ProfileContext|"
+msgid "Part Line Call"
+msgstr "Daļas rindas izsaukums"
+
+#: libcore/context.cpp:65
+msgctxt "ProfileContext|"
+msgid "Line Call"
+msgstr "Rindas izsaukums"
+
+#: libcore/context.cpp:66
+msgctxt "ProfileContext|"
+msgid "Part Jump"
+msgstr "Daļas lēciens"
+
+#: libcore/context.cpp:67
+msgctxt "ProfileContext|"
+msgid "Jump"
+msgstr "Lēciens"
+
+#: libcore/context.cpp:68
+msgctxt "ProfileContext|"
+msgid "Part Instruction"
+msgstr "Daļas instrukcija"
+
+#: libcore/context.cpp:69
+msgctxt "ProfileContext|"
+msgid "Instruction"
+msgstr "Instrukcija"
+
+#: libcore/context.cpp:70
+msgctxt "ProfileContext|"
+msgid "Part Instruction Jump"
+msgstr "Daļas instrukcijas lēciens"
+
+#: libcore/context.cpp:71
+msgctxt "ProfileContext|"
+msgid "Instruction Jump"
+msgstr "Instrukcijas lēciens"
+
+#: libcore/context.cpp:72
+msgctxt "ProfileContext|"
+msgid "Part Instruction Call"
+msgstr "Daļas instrukcijas izsaukums"
+
+#: libcore/context.cpp:73
+msgctxt "ProfileContext|"
+msgid "Instruction Call"
+msgstr "Instrukcijas izsaukums"
+
+#: libcore/context.cpp:74
+msgctxt "ProfileContext|"
+msgid "Part Call"
+msgstr "Daļas izsaukums"
+
+#: libcore/context.cpp:75
+msgctxt "ProfileContext|"
+msgid "Call"
+msgstr "Izsaukums"
+
+#: libcore/context.cpp:76
+msgctxt "ProfileContext|"
+msgid "Part Function"
+msgstr "Daļas funkcija"
+
+#: libcore/context.cpp:77
+msgctxt "ProfileContext|"
+msgid "Function Source File"
+msgstr "Funkcijas pirmkoda datne"
+
+#: libcore/context.cpp:78
+msgctxt "ProfileContext|"
+msgid "Function"
+msgstr "Funkcija"
+
+#: libcore/context.cpp:79
+msgctxt "ProfileContext|"
+msgid "Function Cycle"
+msgstr "Funkciju cikls"
+
+#: libcore/context.cpp:80
+msgctxt "ProfileContext|"
+msgid "Part Class"
+msgstr "Daļas klase"
+
+#: libcore/context.cpp:81
+msgctxt "ProfileContext|"
+msgid "Class"
+msgstr "Klase"
+
+#: libcore/context.cpp:82
+msgctxt "ProfileContext|"
+msgid "Part Source File"
+msgstr "Daļas pirmkoda datne"
+
+#: libcore/context.cpp:83
+msgctxt "ProfileContext|"
+msgid "Source File"
+msgstr "Pirmkoda datne"
+
+#: libcore/context.cpp:84
+msgctxt "ProfileContext|"
+msgid "Part ELF Object"
+msgstr "Daļas ELF objekts"
+
+#: libcore/context.cpp:85
+msgctxt "ProfileContext|"
+msgid "ELF Object"
+msgstr "ELF objekts"
+
+#: libcore/context.cpp:86
+msgctxt "ProfileContext|"
+msgid "Profile Part"
+msgstr "Profila daļa"
+
+#: libcore/context.cpp:87
+msgctxt "ProfileContext|"
+msgid "Program Trace"
+msgstr "Programmas trase"
+
+#: libcore/context.cpp:88
+msgctxt "ProfileContext|"
+msgid "BasicBlock"
+msgstr "Pamatbloks"
+
+#: libcore/costitem.cpp:48
+#, qt-format
+msgctxt "QObject|"
+msgid "%1 from %2"
+msgstr "%1 no %2"
+
+#: libcore/costitem.cpp:54 libcore/costitem.cpp:59 libcore/tracedata.cpp:1984
+#: libcore/tracedata.cpp:2046 libcore/tracedata.cpp:3024
+#: libcore/tracedata.cpp:3125 libviews/partgraph.cpp:409
+msgctxt "QObject|"
+msgid "(unknown)"
+msgstr "(nezināms)"
+
+#: libcore/globalconfig.cpp:77
+msgctxt "QObject|"
+msgid "Instruction Fetch"
+msgstr "Instrukciju ielase"
+
+#: libcore/globalconfig.cpp:78
+msgctxt "QObject|"
+msgid "Data Read Access"
+msgstr "Datu lasīšanas piekļuve"
+
+#: libcore/globalconfig.cpp:79
+msgctxt "QObject|"
+msgid "Data Write Access"
+msgstr "Datu rakstīšanas piekļuve"
+
+#: libcore/globalconfig.cpp:80
+msgctxt "QObject|"
+msgid "L1 Instr. Fetch Miss"
+msgstr "L1 instr. ielases netrāpījums"
+
+#: libcore/globalconfig.cpp:81
+msgctxt "QObject|"
+msgid "L1 Data Read Miss"
+msgstr "L1 datu lasīšanas netrāpījums"
+
+#: libcore/globalconfig.cpp:82
+msgctxt "QObject|"
+msgid "L1 Data Write Miss"
+msgstr "L1 datu rakstīšanas netrāpījums"
+
+#: libcore/globalconfig.cpp:83
+msgctxt "QObject|"
+msgid "L2 Instr. Fetch Miss"
+msgstr "L2 instr. ielases netrāpījums"
+
+#: libcore/globalconfig.cpp:84
+msgctxt "QObject|"
+msgid "L2 Data Read Miss"
+msgstr "L2 datu lasīšanas netrāpījums"
+
+#: libcore/globalconfig.cpp:85
+msgctxt "QObject|"
+msgid "L2 Data Write Miss"
+msgstr "L2 datu rakstīšanas netrāpījums"
+
+#: libcore/globalconfig.cpp:86
+msgctxt "QObject|"
+msgid "LL Instr. Fetch Miss"
+msgstr "LL instr. ielases netrāpījums"
+
+#: libcore/globalconfig.cpp:87
+msgctxt "QObject|"
+msgid "LL Data Read Miss"
+msgstr "LL datu lasīšanas netrāpījums"
+
+#: libcore/globalconfig.cpp:88
+msgctxt "QObject|"
+msgid "LL Data Write Miss"
+msgstr "LL datu rakstīšanas netrāpījums"
+
+#: libcore/globalconfig.cpp:89
+msgctxt "QObject|"
+msgid "L1 Miss Sum"
+msgstr "L1 netrāpījumu summa"
+
+#: libcore/globalconfig.cpp:90
+msgctxt "QObject|"
+msgid "L2 Miss Sum"
+msgstr "L2 netrāpījumu summa"
+
+#: libcore/globalconfig.cpp:91
+msgctxt "QObject|"
+msgid "Last-level Miss Sum"
+msgstr "Pēdējā līmeņa netrāpījumu summa"
+
+#: libcore/globalconfig.cpp:92
+msgctxt "QObject|"
+msgid "Indirect Branch"
+msgstr "Netiešs zarojums"
+
+#: libcore/globalconfig.cpp:93
+msgctxt "QObject|"
+msgid "Mispredicted Ind. Branch"
+msgstr "Kļūdaini prognozēts netieš. zarojums"
+
+#: libcore/globalconfig.cpp:94
+msgctxt "QObject|"
+msgid "Conditional Branch"
+msgstr "Nosacījuma zarojums"
+
+#: libcore/globalconfig.cpp:95
+msgctxt "QObject|"
+msgid "Mispredicted Cond. Branch"
+msgstr "Kļūdaini prognozēts nosac. zarojums"
+
+#: libcore/globalconfig.cpp:96
+msgctxt "QObject|"
+msgid "Mispredicted Branch"
+msgstr "Kļūdaini prognozēts zarojums"
+
+#: libcore/globalconfig.cpp:97
+msgctxt "QObject|"
+msgid "Global Bus Event"
+msgstr "Globālās kopnes notikums"
+
+#: libcore/globalconfig.cpp:98
+msgctxt "QObject|"
+msgid "Samples"
+msgstr "Paraugi"
+
+#: libcore/globalconfig.cpp:99
+msgctxt "QObject|"
+msgid "System Time"
+msgstr "Sistēmas laiks"
+
+#: libcore/globalconfig.cpp:100
+msgctxt "QObject|"
+msgid "User Time"
+msgstr "Lietotāja laiks"
+
+#: libcore/globalconfig.cpp:101
+msgctxt "QObject|"
+msgid "Cycle Estimation"
+msgstr "Ciklu novērtējums"
+
+#: libcore/tracedata.cpp:1245
+msgctxt "QObject|"
+msgid "(no caller)"
+msgstr "(nav izsaucēja)"
+
+#: libcore/tracedata.cpp:1252 libcore/tracedata.cpp:1271
+#, qt-format
+msgctxt "QObject|"
+msgid "%1 via %2"
+msgstr "%1 caur %2"
+
+#: libcore/tracedata.cpp:1261
+msgctxt "QObject|"
+msgid "(no callee)"
+msgstr "(nav izsauktā)"
+
+#: libcore/tracedata.cpp:2873
+msgctxt "QObject|"
+msgid "(global)"
+msgstr "(globāls)"
+
+#: libcore/tracedata.cpp:3308
+msgctxt "QObject|"
+msgid "(not found)"
+msgstr "(nav atrasts)"
+
+#: libcore/tracedata.cpp:3856
+msgctxt "TraceData|"
+msgid "Recalculating Function Cycles..."
+msgstr "Pārrēķina funkciju ciklus..."
+
+#: libviews/callgraphview.cpp:413
+#, qt-format
+msgctxt "QObject|"
+msgid "Call(s) from %1"
+msgstr "Izsaukumi no %1"
+
+#: libviews/callgraphview.cpp:416
+#, qt-format
+msgctxt "QObject|"
+msgid "Call(s) to %1"
+msgstr "Izsaukumi uz %1"
+
+#: libviews/callgraphview.cpp:418
+msgctxt "QObject|"
+msgid "(unknown call)"
+msgstr "(nezināms izsaukums)"
+
+#: libviews/callgraphview.cpp:907 libviews/controlflowgraphview.cpp:1414
+#: libviews/controlflowgraphview.cpp:2449
+msgctxt "QObject|"
+msgid "Export Graph"
+msgstr "Eksportēt grafu"
+
+#: libviews/callgraphview.cpp:1590
+msgctxt "CallGraphView|"
+msgid ""
+"<b>Call Graph around active Function</b><p>Depending on configuration, this "
+"view shows the call graph environment of the active function. Note: the "
+"shown cost is <b>only</b> the cost which is spent while the active function "
+"was actually running; i.e. the cost shown for main() - if it is visible - "
+"should be the same as the cost of the active function, as that is the part "
+"of inclusive cost of main() spent while the active function was running.</"
+"p><p>For cycles, blue call arrows indicate that this is an artificial call "
+"added for correct drawing which actually never happened.</p><p>If the graph "
+"is larger than the widget area, an overview panner is shown in one edge. "
+"There are similar visualization options to the Call Treemap; the selected "
+"function is highlighted.</p>"
+msgstr ""
+"<b>Izsaukumu grafs ap aktīvo funkciju</b><p>Atkarībā no konfigurācijas šis "
+"skats rāda aktīvās funkcijas izsaukumu grafa apkārtni. Piezīme: parādītās "
+"izmaksas ir <b>tikai</b> izmaksas, kas radušās, kamēr aktīvā funkcija "
+"faktiski darbojās; t.i., main() izmaksām — ja tā ir redzama — jābūt tādām "
+"pašām kā aktīvās funkcijas izmaksām, jo tā ir main() iekļaujošo izmaksu "
+"daļa, kas radusies, kamēr darbojās aktīvā funkcija.</p><p>Cikliem zilās "
+"izsaukumu bultas norāda, ka tas ir mākslīgs izsaukums, kas pievienots "
+"pareizai zīmēšanai un patiesībā nekad nav noticis.</p><p>Ja grafs ir lielāks "
+"par logrīka laukumu, vienā malā tiek rādīts pārskata panorāmas logs. "
+"Vizualizācijas opcijas ir līdzīgas kā izsaukumu koka kartei; izvēlētā "
+"funkcija ir izcelta.</p>"
+
+#: libviews/callgraphview.cpp:2002
+msgctxt "CallGraphView|"
+msgid ""
+"Warning: a long lasting graph layouting is in progress.\n"
+"Reduce node/edge limits for speedup.\n"
+msgstr ""
+"Brīdinājums: notiek ilgstoša grafa izkārtošana.\n"
+"Samaziniet virsotņu/šķautņu ierobežojumus, lai paātrinātu.\n"
+
+#: libviews/callgraphview.cpp:2005
+msgctxt "CallGraphView|"
+msgid "Layouting stopped.\n"
+msgstr "Izkārtošana apturēta.\n"
+
+#: libviews/callgraphview.cpp:2007
+#, qt-format
+msgctxt "CallGraphView|"
+msgid "The call graph has %1 nodes and %2 edges.\n"
+msgstr "Izsaukumu grafā ir %1 virsotnes un %2 šķautnes.\n"
+
+#: libviews/callgraphview.cpp:2016
+msgctxt "CallGraphView|"
+msgid "No graph available because the layouting process failed.\n"
+msgstr "Grafs nav pieejams, jo izkārtošanas process neizdevās.\n"
+
+#: libviews/callgraphview.cpp:2018
+#, qt-format
+msgctxt "CallGraphView|"
+msgid ""
+"Trying to run the following command did not work:\n"
+"'%1'\n"
+msgstr ""
+"Mēģinājums izpildīt šo komandu nedarbojās:\n"
+"„%1“\n"
+
+#: libviews/callgraphview.cpp:2020 libviews/callgraphview.cpp:2537
+msgctxt "CallGraphView|"
+msgid "Please check that 'dot' is installed (package GraphViz)."
+msgstr "Lūdzu, pārbaudiet, vai „dot“ ir instalēts (pakotne GraphViz)."
+
+#: libviews/callgraphview.cpp:2062
+msgctxt "CallGraphView|"
+msgid "No item activated for which to draw the call graph."
+msgstr "Nav aktivizēts vienums, kam zīmēt izsaukumu grafu."
+
+#: libviews/callgraphview.cpp:2074
+msgctxt "CallGraphView|"
+msgid "No call graph can be drawn for the active item."
+msgstr "Aktīvajam vienumam nevar uzzīmēt izsaukumu grafu."
+
+#: libviews/callgraphview.cpp:2536
+msgctxt "CallGraphView|"
+msgid "Error running the graph layouting tool.\n"
+msgstr "Kļūda, izpildot grafa izkārtošanas rīku.\n"
+
+#: libviews/callgraphview.cpp:2541
+#, qt-format
+msgctxt "CallGraphView|"
+msgid ""
+"There is no call graph available for function\n"
+"\t'%1'\n"
+"because it has no cost of the selected event type."
+msgstr ""
+"Funkcijai\n"
+"\t„%1“\n"
+"nav pieejams izsaukumu grafs, jo tai nav izmaksu izvēlētajam notikuma tipam."
+
+#: libviews/callgraphview.cpp:2782
+msgctxt "CallGraphView|"
+msgid "Caller Depth"
+msgstr "Izsaucēju dziļums"
+
+#: libviews/callgraphview.cpp:2783 libviews/callgraphview.cpp:2823
+msgctxt "CallGraphView|"
+msgid "Unlimited"
+msgstr "Neierobežots"
+
+#: libviews/callgraphview.cpp:2786 libviews/callgraphview.cpp:2826
+msgctxt "CallGraphView|None"
+msgid "Depth 0"
+msgstr "Dziļums 0"
+
+#: libviews/callgraphview.cpp:2787 libviews/callgraphview.cpp:2827
+msgctxt "CallGraphView|"
+msgid "max. 1"
+msgstr "maks. 1"
+
+#: libviews/callgraphview.cpp:2788 libviews/callgraphview.cpp:2828
+msgctxt "CallGraphView|"
+msgid "max. 2"
+msgstr "maks. 2"
+
+#: libviews/callgraphview.cpp:2789 libviews/callgraphview.cpp:2829
+msgctxt "CallGraphView|"
+msgid "max. 5"
+msgstr "maks. 5"
+
+#: libviews/callgraphview.cpp:2790 libviews/callgraphview.cpp:2830
+msgctxt "CallGraphView|"
+msgid "max. 10"
+msgstr "maks. 10"
+
+#: libviews/callgraphview.cpp:2791 libviews/callgraphview.cpp:2831
+msgctxt "CallGraphView|"
+msgid "max. 15"
+msgstr "maks. 15"
+
+#: libviews/callgraphview.cpp:2822
+msgctxt "CallGraphView|"
+msgid "Callee Depth"
+msgstr "Izsaukto dziļums"
+
+#: libviews/callgraphview.cpp:2862
+msgctxt "CallGraphView|"
+msgid "Min. Node Cost"
+msgstr "Min. virsotnes izmaksas"
+
+#: libviews/callgraphview.cpp:2863
+msgctxt "CallGraphView|"
+msgid "No Minimum"
+msgstr "Bez minimuma"
+
+#: libviews/callgraphview.cpp:2869
+msgctxt "CallGraphView|"
+msgid "50 %"
+msgstr "50 %"
+
+#: libviews/callgraphview.cpp:2870
+msgctxt "CallGraphView|"
+msgid "20 %"
+msgstr "20 %"
+
+#: libviews/callgraphview.cpp:2871
+msgctxt "CallGraphView|"
+msgid "10 %"
+msgstr "10 %"
+
+#: libviews/callgraphview.cpp:2872
+msgctxt "CallGraphView|"
+msgid "5 %"
+msgstr "5 %"
+
+#: libviews/callgraphview.cpp:2873
+msgctxt "CallGraphView|"
+msgid "2 %"
+msgstr "2 %"
+
+#: libviews/callgraphview.cpp:2874
+msgctxt "CallGraphView|"
+msgid "1 %"
+msgstr "1 %"
+
+#: libviews/callgraphview.cpp:2904
+msgctxt "CallGraphView|"
+msgid "Min. Call Cost"
+msgstr "Min. izsaukuma izmaksas"
+
+#: libviews/callgraphview.cpp:2905
+msgctxt "CallGraphView|"
+msgid "Same as Node"
+msgstr "Tāpat kā virsotnei"
+
+#: libviews/callgraphview.cpp:2907
+msgctxt "CallGraphView|"
+msgid "50 % of Node"
+msgstr "50 % no virsotnes"
+
+#: libviews/callgraphview.cpp:2909
+msgctxt "CallGraphView|"
+msgid "20 % of Node"
+msgstr "20 % no virsotnes"
+
+#: libviews/callgraphview.cpp:2911
+msgctxt "CallGraphView|"
+msgid "10 % of Node"
+msgstr "10 % no virsotnes"
+
+#: libviews/callgraphview.cpp:2940
+msgctxt "CallGraphView|"
+msgid "Birds-eye View"
+msgstr "Skats no putna lidojuma"
+
+#: libviews/callgraphview.cpp:2941
+msgctxt "CallGraphView|"
+msgid "Top Left"
+msgstr "Augšā pa kreisi"
+
+#: libviews/callgraphview.cpp:2942
+msgctxt "CallGraphView|"
+msgid "Top Right"
+msgstr "Augšā pa labi"
+
+#: libviews/callgraphview.cpp:2943
+msgctxt "CallGraphView|"
+msgid "Bottom Left"
+msgstr "Apakšā pa kreisi"
+
+#: libviews/callgraphview.cpp:2944
+msgctxt "CallGraphView|"
+msgid "Bottom Right"
+msgstr "Apakšā pa labi"
+
+#: libviews/callgraphview.cpp:2945
+msgctxt "CallGraphView|"
+msgid "Automatic"
+msgstr "Automātiski"
+
+#: libviews/callgraphview.cpp:2946
+msgctxt "CallGraphView|"
+msgid "Hide"
+msgstr "Slēpt"
+
+#: libviews/callgraphview.cpp:2976
+msgctxt "CallGraphView|"
+msgid "Layout"
+msgstr "Izkārtojums"
+
+#: libviews/callgraphview.cpp:2977
+msgctxt "CallGraphView|"
+msgid "Top to Down"
+msgstr "No augšas uz leju"
+
+#: libviews/callgraphview.cpp:2978
+msgctxt "CallGraphView|"
+msgid "Left to Right"
+msgstr "No kreisās uz labo"
+
+#: libviews/callgraphview.cpp:2979
+msgctxt "CallGraphView|"
+msgid "Circular"
+msgstr "Apļveida"
+
+#: libviews/callgraphview.cpp:3019 libviews/callgraphview.cpp:3024
+#: libviews/callgraphview.cpp:3044
+#, qt-format
+msgctxt "CallGraphView|"
+msgid "Go to '%1'"
+msgstr "Iet uz „%1“"
+
+#: libviews/callgraphview.cpp:3055
+msgctxt "CallGraphView|"
+msgid "Stop Layouting"
+msgstr "Apturēt izkārtošanu"
+
+#: libviews/callgraphview.cpp:3062
+msgctxt "CallGraphView|"
+msgid "Export Graph"
+msgstr "Eksportēt grafu"
+
+#: libviews/callgraphview.cpp:3063
+msgctxt "CallGraphView|"
+msgid "As DOT file..."
+msgstr "Kā DOT datni..."
+
+#: libviews/callgraphview.cpp:3064
+msgctxt "CallGraphView|"
+msgid "As Image..."
+msgstr "Kā attēlu..."
+
+#: libviews/callgraphview.cpp:3067
+msgctxt "CallGraphView|"
+msgid "Graph"
+msgstr "Grafs"
+
+#: libviews/callgraphview.cpp:3075
+msgctxt "CallGraphView|"
+msgid "Arrows for Skipped Calls"
+msgstr "Bultas izlaistajiem izsaukumiem"
+
+#: libviews/callgraphview.cpp:3080
+msgctxt "CallGraphView|"
+msgid "Inner-cycle Calls"
+msgstr "Cikla iekšējie izsaukumi"
+
+#: libviews/callgraphview.cpp:3085
+msgctxt "CallGraphView|"
+msgid "Cluster Groups"
+msgstr "Klasteru grupas"
+
+#: libviews/callgraphview.cpp:3089
+msgctxt "CallGraphView|"
+msgid "Visualization"
+msgstr "Vizualizācija"
+
+#: libviews/callgraphview.cpp:3090
+msgctxt "CallGraphView|"
+msgid "Compact"
+msgstr "Kompakts"
+
+#: libviews/callgraphview.cpp:3093
+msgctxt "CallGraphView|"
+msgid "Normal"
+msgstr "Parasts"
+
+#: libviews/callgraphview.cpp:3096
+msgctxt "CallGraphView|"
+msgid "Tall"
+msgstr "Augsts"
+
+#: libviews/callgraphview.cpp:3128
+msgctxt "CallGraphView|"
+msgid "Export Graph As Image"
+msgstr "Eksportēt grafu kā attēlu"
+
+#: libviews/callgraphview.cpp:3130
+msgctxt "CallGraphView|"
+msgid "Images (*.png *.jpg)"
+msgstr "Attēli (*.png *.jpg)"
+
+#: libviews/callitem.cpp:73 libviews/partlistitem.cpp:131
+msgctxt "QObject|"
+msgid "(active)"
+msgstr "(aktīvs)"
+
+#: libviews/callmapview.cpp:52
+msgctxt "CallMapView|Name"
+msgid "A thing's name"
+msgstr "Nosaukums"
+
+#: libviews/callmapview.cpp:53
+msgctxt "CallMapView|"
+msgid "Cost"
+msgstr "Izmaksas"
+
+#: libviews/callmapview.cpp:54
+msgctxt "CallMapView|"
+msgid "Location"
+msgstr "Atrašanās vieta"
+
+#: libviews/callmapview.cpp:56
+msgctxt "CallMapView|"
+msgid "Calls"
+msgstr "Izsaukumi"
+
+#: libviews/callmapview.cpp:91
+msgctxt "CallMapView|"
+msgid ""
+"<b>Caller Map</b><p>This graph shows the nested hierarchy of all callers of "
+"the current activated function. Each colored rectangle represents a "
+"function; its size tries to be proportional to the cost spent therein while "
+"the active function is running (however, there are drawing constraints).</p>"
+msgstr ""
+"<b>Izsaucēju karte</b><p>Šis grafs rāda visu pašreiz aktivizētās funkcijas "
+"izsaucēju ligzdoto hierarhiju. Katrs krāsainais taisnstūris attēlo funkciju; "
+"tā izmērs cenšas būt proporcionāls tajā radušajām izmaksām, kamēr darbojas "
+"aktīvā funkcija (tomēr ir zīmēšanas ierobežojumi).</p>"
+
+#: libviews/callmapview.cpp:98
+msgctxt "CallMapView|"
+msgid ""
+"<b>Call Map</b><p>This graph shows the nested hierarchy of all callees of "
+"the current activated function. Each colored rectangle represents a "
+"function; its size tries to be proportional to the cost spent therein while "
+"the active function is running (however, there are drawing constraints).</p>"
+msgstr ""
+"<b>Izsaukumu karte</b><p>Šis grafs rāda visu pašreiz aktivizētās funkcijas "
+"izsaukto ligzdoto hierarhiju. Katrs krāsainais taisnstūris attēlo funkciju; "
+"tā izmērs cenšas būt proporcionāls tajā radušajām izmaksām, kamēr darbojas "
+"aktīvā funkcija (tomēr ir zīmēšanas ierobežojumi).</p>"
+
+#: libviews/callmapview.cpp:106
+msgctxt "CallMapView|"
+msgid ""
+"<p>Appearance options can be found in the context menu. To get exact size "
+"proportions, choose 'Hide incorrect borders'. As this mode can be <em>very</"
+"em> time consuming, you may want to limit the maximum drawn nesting level "
+"before. 'Best' determinates the split direction for children from the aspect "
+"ratio of the parent. 'Always Best' decides on remaining space for each "
+"sibling. 'Ignore Proportions' takes space for function name drawing "
+"<em>before</em> drawing children. Note that size proportions can get "
+"<em>heavily</em> wrong.</p><p>This is a <em>TreeMap</em> widget. Keyboard "
+"navigation is available with the left/right arrow keys for traversing "
+"siblings, and up/down arrow keys to go a nesting level up/down. <em>Return</"
+"em> activates the current item.</p>"
+msgstr ""
+"<p>Izskata opcijas atrodamas konteksta izvēlnē. Lai iegūtu precīzas izmēru "
+"proporcijas, izvēlieties „Slēpt nepareizās apmales“. Tā kā šis režīms var "
+"būt <em>ļoti</em> laikietilpīgs, iespējams, vispirms vēlēsieties ierobežot "
+"maksimālo zīmējamo ligzdošanas līmeni. „Labākais“ nosaka bērnu sadalīšanas "
+"virzienu pēc vecāka malu attiecības. „Vienmēr labākais“ lemj pēc atlikušās "
+"vietas katram līdzinieku vienumam. „Ignorēt proporcijas“ aizņem vietu "
+"funkcijas nosaukuma zīmēšanai <em>pirms</em> bērnu zīmēšanas. Ņemiet vērā, "
+"ka izmēru proporcijas var kļūt <em>ļoti</em> nepareizas.</p><p>Šī ir "
+"<em>koka kartes</em> logrīks. Navigācija ar tastatūru pieejama ar bultiņām "
+"pa kreisi/pa labi līdzinieku pārlūkošanai un bultiņām uz augšu/uz leju, lai "
+"pārietu ligzdošanas līmeni augstāk/zemāk. <em>Enter</em> aktivizē pašreizējo "
+"vienumu.</p>"
+
+#: libviews/callmapview.cpp:139
+msgctxt "CallMapView|"
+msgid "Go To"
+msgstr "Iet uz"
+
+#: libviews/callmapview.cpp:170
+msgctxt "CallMapView|"
+msgid "Stop at Depth"
+msgstr "Apstāties dziļumā"
+
+#: libviews/callmapview.cpp:171
+msgctxt "CallMapView|"
+msgid "No Depth Limit"
+msgstr "Bez dziļuma ierobežojuma"
+
+#: libviews/callmapview.cpp:173
+msgctxt "CallMapView|"
+msgid "Depth 10"
+msgstr "Dziļums 10"
+
+#: libviews/callmapview.cpp:174
+msgctxt "CallMapView|"
+msgid "Depth 15"
+msgstr "Dziļums 15"
+
+#: libviews/callmapview.cpp:175
+msgctxt "CallMapView|"
+msgid "Depth 20"
+msgstr "Dziļums 20"
+
+#: libviews/callmapview.cpp:178
+#, qt-format
+msgctxt "CallMapView|"
+msgid "Depth of '%1' (%2)"
+msgstr "„%1“ dziļums (%2)"
+
+#: libviews/callmapview.cpp:185
+#, qt-format
+msgctxt "CallMapView|"
+msgid "Decrement Depth (to %1)"
+msgstr "Samazināt dziļumu (līdz %1)"
+
+#: libviews/callmapview.cpp:187
+#, qt-format
+msgctxt "CallMapView|"
+msgid "Increment Depth (to %1)"
+msgstr "Palielināt dziļumu (līdz %1)"
+
+#: libviews/callmapview.cpp:213
+msgctxt "CallMapView|"
+msgid "Stop at Function"
+msgstr "Apstāties pie funkcijas"
+
+#: libviews/callmapview.cpp:214
+msgctxt "CallMapView|"
+msgid "No Function Limit"
+msgstr "Bez funkcijas ierobežojuma"
+
+#: libviews/callmapview.cpp:257
+msgctxt "CallMapView|"
+msgid "Stop at Area"
+msgstr "Apstāties pie laukuma"
+
+#: libviews/callmapview.cpp:258
+msgctxt "CallMapView|"
+msgid "No Area Limit"
+msgstr "Bez laukuma ierobežojuma"
+
+#: libviews/callmapview.cpp:260
+msgctxt "CallMapView|"
+msgid "100 Pixels"
+msgstr "100 pikseļi"
+
+#: libviews/callmapview.cpp:261
+msgctxt "CallMapView|"
+msgid "200 Pixels"
+msgstr "200 pikseļi"
+
+#: libviews/callmapview.cpp:262
+msgctxt "CallMapView|"
+msgid "500 Pixels"
+msgstr "500 pikseļi"
+
+#: libviews/callmapview.cpp:263
+msgctxt "CallMapView|"
+msgid "1000 Pixels"
+msgstr "1000 pikseļi"
+
+#: libviews/callmapview.cpp:269
+#, qt-format
+msgctxt "CallMapView|"
+msgid "Area of '%1' (%2)"
+msgstr "„%1“ laukums (%2)"
+
+#: libviews/callmapview.cpp:275
+#, qt-format
+msgctxt "CallMapView|"
+msgid "Double Area Limit (to %1)"
+msgstr "Divkāršot laukuma ierobežojumu (līdz %1)"
+
+#: libviews/callmapview.cpp:277
+#, qt-format
+msgctxt "CallMapView|"
+msgid "Half Area Limit (to %1)"
+msgstr "Uz pusi samazināt laukuma ierobežojumu (līdz %1)"
+
+#: libviews/callmapview.cpp:327
+msgctxt "CallMapView|"
+msgid "Visualization"
+msgstr "Vizualizācija"
+
+#: libviews/callmapview.cpp:328
+msgctxt "CallMapView|"
+msgid "Split Direction"
+msgstr "Sadalīšanas virziens"
+
+#: libviews/callmapview.cpp:331
+msgctxt "CallMapView|"
+msgid "Skip Incorrect Borders"
+msgstr "Izlaist nepareizās apmales"
+
+#: libviews/callmapview.cpp:336
+msgctxt "CallMapView|"
+msgid "Border Width"
+msgstr "Apmales platums"
+
+#: libviews/callmapview.cpp:337
+msgctxt "CallMapView|"
+msgid "Border 0"
+msgstr "Apmale 0"
+
+#: libviews/callmapview.cpp:339
+msgctxt "CallMapView|"
+msgid "Border 1"
+msgstr "Apmale 1"
+
+#: libviews/callmapview.cpp:340
+msgctxt "CallMapView|"
+msgid "Border 2"
+msgstr "Apmale 2"
+
+#: libviews/callmapview.cpp:341
+msgctxt "CallMapView|"
+msgid "Border 3"
+msgstr "Apmale 3"
+
+#: libviews/callmapview.cpp:346
+msgctxt "CallMapView|"
+msgid "Draw Symbol Names"
+msgstr "Zīmēt simbolu nosaukumus"
+
+#: libviews/callmapview.cpp:348
+msgctxt "CallMapView|"
+msgid "Draw Cost"
+msgstr "Zīmēt izmaksas"
+
+#: libviews/callmapview.cpp:350
+msgctxt "CallMapView|"
+msgid "Draw Location"
+msgstr "Zīmēt atrašanās vietu"
+
+#: libviews/callmapview.cpp:352
+msgctxt "CallMapView|"
+msgid "Draw Calls"
+msgstr "Zīmēt izsaukumus"
+
+#: libviews/callmapview.cpp:356
+msgctxt "CallMapView|"
+msgid "Ignore Proportions"
+msgstr "Ignorēt proporcijas"
+
+#: libviews/callmapview.cpp:358
+msgctxt "CallMapView|"
+msgid "Allow Rotation"
+msgstr "Atļaut pagriešanu"
+
+#: libviews/callmapview.cpp:376
+msgctxt "CallMapView|"
+msgid "Shading"
+msgstr "Ēnojums"
+
+#: libviews/callmapview.cpp:428
+#, qt-format
+msgctxt "CallMapView|"
+msgid "Call Map: Current is '%1'"
+msgstr "Izsaukumu karte: pašreizējais ir „%1“"
+
+#: libviews/callmapview.cpp:621
+msgctxt "QObject|"
+msgid "(no function)"
+msgstr "(nav funkcijas)"
+
+#: libviews/callmapview.cpp:761 libviews/callmapview.cpp:880
+msgctxt "QObject|"
+msgid "(no call)"
+msgstr "(nav izsaukuma)"
+
+#: libviews/callview.cpp:37
+msgctxt "CallView|"
+msgid "Cost"
+msgstr "Izmaksas"
+
+#: libviews/callview.cpp:38
+msgctxt "CallView|"
+msgid "Cost per call"
+msgstr "Izmaksas uz izsaukumu"
+
+#: libviews/callview.cpp:39
+msgctxt "CallView|"
+msgid "Cost 2"
+msgstr "Izmaksas 2"
+
+#: libviews/callview.cpp:40
+msgctxt "CallView|"
+msgid "Cost 2 per call"
+msgstr "Izmaksas 2 uz izsaukumu"
+
+#: libviews/callview.cpp:41
+msgctxt "CallView|"
+msgid "Count"
+msgstr "Skaits"
+
+#: libviews/callview.cpp:42
+msgctxt "CallView|"
+msgid "Caller"
+msgstr "Izsaucējs"
+
+#: libviews/callview.cpp:42
+msgctxt "CallView|"
+msgid "Callee"
+msgstr "Izsauktais"
+
+#: libviews/callview.cpp:76
+msgctxt "CallView|"
+msgid ""
+"<b>List of direct Callers</b><p>This list shows all functions calling the "
+"current selected one directly, together with a call count and the cost spent "
+"in the current selected function while being called from the function from "
+"the list.</p><p>An icon instead of an inclusive cost specifies that this is "
+"a call inside of a recursive cycle. An inclusive cost makes no sense here.</"
+"p><p>Selecting a function makes it the current selected one of this "
+"information panel. If there are two panels (Split mode), the function of the "
+"other panel is changed instead.</p>"
+msgstr ""
+"<b>Tiešo izsaucēju saraksts</b><p>Šis saraksts rāda visas funkcijas, kas "
+"tieši izsauc pašlaik izvēlēto, kopā ar izsaukumu skaitu un izmaksām, kas "
+"radušās pašlaik izvēlētajā funkcijā, kamēr to izsauca saraksta funkcija.</"
+"p><p>Ikona iekļaujošo izmaksu vietā norāda, ka tas ir izsaukums rekursīvā "
+"ciklā. Iekļaujošajām izmaksām šeit nav jēgas.</p><p>Izvēloties funkciju, tā "
+"kļūst par šī informācijas paneļa pašlaik izvēlēto. Ja ir divi paneļi "
+"(sadalīšanas režīms), tā vietā tiek mainīta otra paneļa funkcija.</p>"
+
+#: libviews/callview.cpp:89
+msgctxt "CallView|"
+msgid ""
+"<b>List of direct Callees</b><p>This list shows all functions called by the "
+"current selected one directly, together with a call count and the cost spent "
+"in this function while being called from the selected function.</"
+"p><p>Selecting a function makes it the current selected one of this "
+"information panel. If there are two panels (Split mode), the function of the "
+"other panel is changed instead.</p>"
+msgstr ""
+"<b>Tiešo izsaukto saraksts</b><p>Šis saraksts rāda visas funkcijas, ko tieši "
+"izsauc pašlaik izvēlētā, kopā ar izsaukumu skaitu un izmaksām, kas radušās "
+"šajā funkcijā, kamēr to izsauca izvēlētā funkcija.</p><p>Izvēloties "
+"funkciju, tā kļūst par šī informācijas paneļa pašlaik izvēlēto. Ja ir divi "
+"paneļi (sadalīšanas režīms), tā vietā tiek mainīta otra paneļa funkcija.</p>"
+
+#: libviews/callview.cpp:118 libviews/callview.cpp:123
+#, qt-format
+msgctxt "CallView|"
+msgid "Go to '%1'"
+msgstr "Iet uz „%1“"
+
+#: libviews/callview.cpp:257 libviews/callview.cpp:261
+#, qt-format
+msgctxt "CallView|"
+msgid "%1 per call"
+msgstr "%1 uz izsaukumu"
+
+#: libviews/controlflowgraphview.cpp:623
+msgctxt "QObject|"
+msgid ""
+"Control-flow graph requires running callgrind with option --dump-instr=yes"
+msgstr ""
+"Vadības plūsmas grafam vajadzīga callgrind izpilde ar opciju --dump-instr=yes"
+
+#: libviews/controlflowgraphview.cpp:932
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"For annotated machine code, the following object file is needed\n"
+"    '%1'\n"
+"This file cannot be found.\n"
+msgstr ""
+"Anotētam mašīnkodam vajadzīga šī objekta datne\n"
+"    „%1“\n"
+"Šo datni nevar atrast.\n"
+
+#: libviews/controlflowgraphview.cpp:936
+msgctxt "QObject|"
+msgid "If cross-compiled, set SYSROOT variable."
+msgstr "Ja kompilēts šķērskompilācijā, iestatiet mainīgo SYSROOT."
+
+#: libviews/controlflowgraphview.cpp:960
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"There is an error trying to execute the command\n"
+"    '%1'\n"
+"Check that you have installed 'objdump'.\n"
+"This utility can be found in the 'binutils' package"
+msgstr ""
+"Mēģinot izpildīt komandu, radās kļūda\n"
+"    „%1“\n"
+"Pārbaudiet, vai ir instalēts „objdump“.\n"
+"Šī utilīta atrodama pakotnē „binutils“"
+
+#: libviews/controlflowgraphview.cpp:1041
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"There are %1 cost line(s) without machine code.\n"
+"This happens because the code of %2 does not seem to match the profile data "
+"file.\n"
+"Are you using an old profile data file or is the abovementioned\n"
+"ELF object from an updated installation/another machine?"
+msgstr ""
+"Ir %1 izmaksu rindas bez mašīnkoda.\n"
+"Tas notiek tāpēc, ka %2 kods, šķiet, neatbilst profila datu datnei.\n"
+"Vai izmantojat vecu profila datu datni, vai arī iepriekš minētais\n"
+"ELF objekts ir no atjauninātas instalācijas/cita datora?"
+
+#: libviews/controlflowgraphview.cpp:1051
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"There seems to be an error trying to execute the command '%1'.\n"
+"Check that the ELF object used in the command exists.\n"
+"Check that you have installed 'objdump'.\n"
+"This utility can be found in the 'binutils' package."
+msgstr ""
+"Šķiet, mēģinot izpildīt komandu „%1“, radās kļūda.\n"
+"Pārbaudiet, vai komandā izmantotais ELF objekts pastāv.\n"
+"Pārbaudiet, vai ir instalēts „objdump“.\n"
+"Šī utilīta atrodama pakotnē „binutils“."
+
+#: libviews/controlflowgraphview.cpp:1772
+msgctxt "QObject|"
+msgid "This is Control Flow Graph by KetchuppOfficial"
+msgstr "Šis ir vadības plūsmas grafs, autors KetchuppOfficial"
+
+#: libviews/controlflowgraphview.cpp:1828
+msgctxt "QObject|"
+msgid ""
+"Warning: a long lasting graph layouting is in progress.\n"
+"Reduce node/edge limits for speedup.\n"
+msgstr ""
+"Brīdinājums: notiek ilgstoša grafa izkārtošana.\n"
+"Samaziniet virsotņu/šķautņu ierobežojumus, lai paātrinātu.\n"
+
+#: libviews/controlflowgraphview.cpp:1831
+msgctxt "QObject|"
+msgid "Layouting stopped.\n"
+msgstr "Izkārtošana apturēta.\n"
+
+#: libviews/controlflowgraphview.cpp:1833
+#, qt-format
+msgctxt "QObject|"
+msgid "The call graph has %1 nodes and %2 edges.\n"
+msgstr "Izsaukumu grafā ir %1 virsotnes un %2 šķautnes.\n"
+
+#: libviews/controlflowgraphview.cpp:1841
+msgctxt "QObject|"
+msgid "No graph available because the layouting process failed.\n"
+msgstr "Grafs nav pieejams, jo izkārtošanas process neizdevās.\n"
+
+#: libviews/controlflowgraphview.cpp:1843
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"Trying to run the following command did not work:\n"
+"'%1'\n"
+msgstr ""
+"Mēģinājums izpildīt šo komandu nedarbojās:\n"
+"„%1“\n"
+
+#: libviews/controlflowgraphview.cpp:1845
+msgctxt "QObject|"
+msgid "Please check that 'dot' is installed (package GraphViz)."
+msgstr "Lūdzu, pārbaudiet, vai „dot“ ir instalēts (pakotne GraphViz)."
+
+#: libviews/controlflowgraphview.cpp:2209
+msgctxt "QObject|"
+msgid ""
+"Error running the graph layouting tool.\n"
+"Please check that 'dot' is installed (package Graphviz)."
+msgstr ""
+"Kļūda, izpildot grafa izkārtošanas rīku.\n"
+"Lūdzu, pārbaudiet, vai „dot“ ir instalēts (pakotne Graphviz)."
+
+#: libviews/controlflowgraphview.cpp:2399
+msgctxt "QObject|"
+msgid "This basic block"
+msgstr "Šis pamatbloks"
+
+#: libviews/controlflowgraphview.cpp:2401
+#: libviews/controlflowgraphview.cpp:2432
+msgctxt "QObject|"
+msgid "PC only"
+msgstr "Tikai PC"
+
+#: libviews/controlflowgraphview.cpp:2405
+#: libviews/controlflowgraphview.cpp:2436
+msgctxt "QObject|"
+msgid "Show instructions' PC"
+msgstr "Rādīt instrukciju PC"
+
+#: libviews/controlflowgraphview.cpp:2409
+#: libviews/controlflowgraphview.cpp:2440
+msgctxt "QObject|"
+msgid "Show instructions' cost"
+msgstr "Rādīt instrukciju izmaksas"
+
+#: libviews/controlflowgraphview.cpp:2426
+msgctxt "QObject|"
+msgid "Intel ASM Syntax"
+msgstr "Intel ASM sintakse"
+
+#: libviews/controlflowgraphview.cpp:2450
+msgctxt "QObject|"
+msgid "As DOT file..."
+msgstr "Kā DOT datni..."
+
+#: libviews/controlflowgraphview.cpp:2451
+msgctxt "QObject|"
+msgid "As Image..."
+msgstr "Kā attēlu..."
+
+#: libviews/controlflowgraphview.cpp:2562
+msgctxt "QObject|"
+msgid "Export Graph as Image"
+msgstr "Eksportēt grafu kā attēlu"
+
+#: libviews/controlflowgraphview.cpp:2564
+msgctxt "QObject|"
+msgid "Images (*.png *.jpg)"
+msgstr "Attēli (*.png *.jpg)"
+
+#: libviews/controlflowgraphview.cpp:2997
+msgctxt "QObject|"
+msgid "No trace data"
+msgstr "Nav trases datu"
+
+#: libviews/controlflowgraphview.cpp:3002
+msgctxt "QObject|"
+msgid "No item activated for which to draw the control-flow graph."
+msgstr "Nav aktivizēts vienums, kam zīmēt vadības plūsmas grafu."
+
+#: libviews/controlflowgraphview.cpp:3014
+msgctxt "QObject|"
+msgid "No control-flow graph can be drawn for the active item."
+msgstr "Aktīvajam vienumam nevar uzzīmēt vadības plūsmas grafu."
+
+#: libviews/controlflowgraphview.cpp:3109
+msgctxt "QObject|"
+msgid "Stop Layouting"
+msgstr "Apturēt izkārtošanu"
+
+#: libviews/controlflowgraphview.cpp:3172
+msgctxt "QObject|"
+msgid "Birds-eye View"
+msgstr "Skats no putna lidojuma"
+
+#: libviews/controlflowgraphview.cpp:3174
+msgctxt "QObject|"
+msgid "Top Left"
+msgstr "Augšā pa kreisi"
+
+#: libviews/controlflowgraphview.cpp:3175
+msgctxt "QObject|"
+msgid "Top Right"
+msgstr "Augšā pa labi"
+
+#: libviews/controlflowgraphview.cpp:3176
+msgctxt "QObject|"
+msgid "Bottom Left"
+msgstr "Apakšā pa kreisi"
+
+#: libviews/controlflowgraphview.cpp:3177
+msgctxt "QObject|"
+msgid "Bottom Right"
+msgstr "Apakšā pa labi"
+
+#: libviews/controlflowgraphview.cpp:3178
+msgctxt "QObject|"
+msgid "Automatic"
+msgstr "Automātiski"
+
+#: libviews/controlflowgraphview.cpp:3179
+msgctxt "QObject|"
+msgid "Hide"
+msgstr "Slēpt"
+
+#: libviews/controlflowgraphview.cpp:3189
+msgctxt "QObject|"
+msgid "Layout"
+msgstr "Izkārtojums"
+
+#: libviews/controlflowgraphview.cpp:3191
+msgctxt "QObject|"
+msgid "Top to Down"
+msgstr "No augšas uz leju"
+
+#: libviews/controlflowgraphview.cpp:3192
+msgctxt "QObject|"
+msgid "Left to Right"
+msgstr "No kreisās uz labo"
+
+#: libviews/controlflowgraphview.cpp:3202
+msgctxt "QObject|"
+msgid "Min. basic block cost"
+msgstr "Min. pamatbloka izmaksas"
+
+#: libviews/controlflowgraphview.cpp:3204
+msgctxt "QObject|"
+msgid "Undefined"
+msgstr "Nedefinēts"
+
+#: libviews/controlflowgraphview.cpp:3207
+#, qt-format
+msgctxt "QObject|"
+msgid "%1%"
+msgstr "%1%"
+
+#: libviews/costlistitem.cpp:53
+#, qt-format
+msgctxt "QObject|"
+msgid "(%n item(s) skipped)"
+msgid_plural "(%n item(s) skipped)"
+msgstr[0] "(izlaists %n vienums)"
+msgstr[1] "(izlaisti %n vienumi)"
+msgstr[2] "(izlaists %n vienumu)"
+
+#: libviews/coverageitem.cpp:58 libviews/coverageitem.cpp:195
+#, qt-format
+msgctxt "QObject|"
+msgid "(%n function(s) skipped)"
+msgid_plural "(%n function(s) skipped)"
+msgstr[0] "(izlaista %n funkcija)"
+msgstr[1] "(izlaistas %n funkcijas)"
+msgstr[2] "(izlaistas %n funkciju)"
+
+#: libviews/coverageview.cpp:37
+msgctxt "CoverageView|"
+msgid "Incl."
+msgstr "Iekļ."
+
+#: libviews/coverageview.cpp:40 libviews/coverageview.cpp:47
+msgctxt "CoverageView|"
+msgid "Distance"
+msgstr "Attālums"
+
+#: libviews/coverageview.cpp:41
+msgctxt "CoverageView|"
+msgid "Called"
+msgstr "Izsaukts"
+
+#: libviews/coverageview.cpp:42
+msgctxt "CoverageView|"
+msgid "Caller"
+msgstr "Izsaucējs"
+
+#: libviews/coverageview.cpp:46
+msgctxt "CoverageView|"
+msgid "Self"
+msgstr "Pašam"
+
+#: libviews/coverageview.cpp:48
+msgctxt "CoverageView|"
+msgid "Calling"
+msgstr "Izsauc"
+
+#: libviews/coverageview.cpp:49
+msgctxt "CoverageView|"
+msgid "Callee"
+msgstr "Izsauktais"
+
+#: libviews/coverageview.cpp:84
+msgctxt "CoverageView|"
+msgid ""
+"<b>List of all Callers</b><p>This list shows all functions calling the "
+"current selected one, either directly or with several functions in-between "
+"on the stack; the number of functions in-between plus one is called the "
+"<em>Distance</em> (e.g. for function A,B,C there exists a call from A to C "
+"when A calls B and B calls C, i.e. A => B => C. The distance here is 2).</"
+"p><p>Absolute cost shown is the cost spent in the selected function while a "
+"listed function is active; relative cost is the percentage of all cost spent "
+"in the selected function while the listed one is active. The cost graphic "
+"shows logarithmic percentage with a different color for each distance.</"
+"p><p>As there can be many calls from the same function, the distance column "
+"sometimes shows the range of distances for all calls happening; then, in "
+"parentheses, there is the medium distance, i.e. the distance where most of "
+"the call costs happened.</p><p>Selecting a function makes it the current "
+"selected one of this information panel. If there are two panels (Split "
+"mode), the function of the other panel is changed instead.</p>"
+msgstr ""
+"<b>Visu izsaucēju saraksts</b><p>Šis saraksts rāda visas funkcijas, kas "
+"izsauc pašlaik izvēlēto — vai nu tieši, vai ar vairākām starpfunkcijām "
+"stekā; starpfunkciju skaitu plus viens sauc par <em>attālumu</em> (piem., "
+"funkcijām A, B, C pastāv izsaukums no A uz C, ja A izsauc B un B izsauc C, t."
+"i., A => B => C. Attālums šeit ir 2).</p><p>Parādītās absolūtās izmaksas ir "
+"izmaksas, kas radušās izvēlētajā funkcijā, kamēr saraksta funkcija ir "
+"aktīva; relatīvās izmaksas ir visu izvēlētajā funkcijā radušos izmaksu "
+"procenti, kamēr saraksta funkcija ir aktīva. Izmaksu grafika rāda "
+"logaritmiskus procentus ar atšķirīgu krāsu katram attālumam.</p><p>Tā kā no "
+"vienas funkcijas var būt daudz izsaukumu, attāluma kolonna dažkārt rāda visu "
+"notikušo izsaukumu attālumu diapazonu; tad iekavās ir vidējais attālums, t."
+"i., attālums, kurā radusies lielākā daļa izsaukumu izmaksu.</p><p>Izvēloties "
+"funkciju, tā kļūst par šī informācijas paneļa pašlaik izvēlēto. Ja ir divi "
+"paneļi (sadalīšanas režīms), tā vietā tiek mainīta otra paneļa funkcija.</p>"
+
+#: libviews/coverageview.cpp:114
+msgctxt "CoverageView|"
+msgid ""
+"<b>List of all Callees</b><p>This list shows all functions called by the "
+"current selected one, either directly or with several function in-between on "
+"the stack; the number of function in-between plus one is called the "
+"<em>Distance</em> (e.g. for function A,B,C there exists a call from A to C "
+"when A calls B and B calls C, i.e. A => B => C. The distance here is 2).</"
+"p><p>Absolute cost shown is the cost spent in the listed function while the "
+"selected is active; relative cost is the percentage of all cost spent in the "
+"listed function while the selected one is active. The cost graphic always "
+"shows logarithmic percentage with a different color for each distance.</"
+"p><p>As there can be many calls to the same function, the distance column "
+"sometimes shows the range of distances for all calls happening; then, in "
+"parentheses, there is the medium distance, i.e. the distance where most of "
+"the call costs happened.</p><p>Selecting a function makes it the current "
+"selected one of this information panel. If there are two panels (Split "
+"mode), the function of the other panel is changed instead.</p>"
+msgstr ""
+"<b>Visu izsaukto saraksts</b><p>Šis saraksts rāda visas funkcijas, ko izsauc "
+"pašlaik izvēlētā — vai nu tieši, vai ar vairākām starpfunkcijām stekā; "
+"starpfunkciju skaitu plus viens sauc par <em>attālumu</em> (piem., funkcijām "
+"A, B, C pastāv izsaukums no A uz C, ja A izsauc B un B izsauc C, t.i., A => "
+"B => C. Attālums šeit ir 2).</p><p>Parādītās absolūtās izmaksas ir izmaksas, "
+"kas radušās saraksta funkcijā, kamēr izvēlētā ir aktīva; relatīvās izmaksas "
+"ir visu saraksta funkcijā radušos izmaksu procenti, kamēr izvēlētā ir "
+"aktīva. Izmaksu grafika vienmēr rāda logaritmiskus procentus ar atšķirīgu "
+"krāsu katram attālumam.</p><p>Tā kā uz vienu funkciju var būt daudz "
+"izsaukumu, attāluma kolonna dažkārt rāda visu notikušo izsaukumu attālumu "
+"diapazonu; tad iekavās ir vidējais attālums, t.i., attālums, kurā radusies "
+"lielākā daļa izsaukumu izmaksu.</p><p>Izvēloties funkciju, tā kļūst par šī "
+"informācijas paneļa pašlaik izvēlēto. Ja ir divi paneļi (sadalīšanas "
+"režīms), tā vietā tiek mainīta otra paneļa funkcija.</p>"
+
+#: libviews/coverageview.cpp:160
+#, qt-format
+msgctxt "CoverageView|"
+msgid "Go to '%1'"
+msgstr "Iet uz „%1“"
+
+#: libviews/eventtypeitem.cpp:48
+msgctxt "QObject|"
+msgid "Unknown Type"
+msgstr "Nezināms tips"
+
+#: libviews/eventtypeview.cpp:37
+msgctxt "EventTypeView|"
+msgid "Event Type"
+msgstr "Notikuma tips"
+
+#: libviews/eventtypeview.cpp:38
+msgctxt "EventTypeView|"
+msgid "Incl."
+msgstr "Iekļ."
+
+#: libviews/eventtypeview.cpp:39
+msgctxt "EventTypeView|"
+msgid "Self"
+msgstr "Pašam"
+
+#: libviews/eventtypeview.cpp:40
+msgctxt "EventTypeView|"
+msgid "Short"
+msgstr "Īsais"
+
+#: libviews/eventtypeview.cpp:42
+msgctxt "EventTypeView|"
+msgid "Formula"
+msgstr "Formula"
+
+#: libviews/eventtypeview.cpp:76
+msgctxt "EventTypeView|"
+msgid ""
+"<b>Cost Types List</b><p>This list shows all cost types available and what "
+"the self/inclusive cost of the current selected function is for that cost "
+"type.</p><p>By choosing a cost type from the list, you change the cost type "
+"of costs shown all over KCachegrind to be the selected one.</p>"
+msgstr ""
+"<b>Izmaksu tipu saraksts</b><p>Šis saraksts rāda visus pieejamos izmaksu "
+"tipus un pašlaik izvēlētās funkcijas pašizmaksas/iekļaujošās izmaksas šim "
+"izmaksu tipam.</p><p>Izvēloties izmaksu tipu no saraksta, visā KCachegrind "
+"rādīto izmaksu tips tiek mainīts uz izvēlēto.</p>"
+
+#: libviews/eventtypeview.cpp:96
+msgctxt "EventTypeView|"
+msgid "Set as Secondary Event Type"
+msgstr "Iestatīt kā sekundāro notikuma tipu"
+
+#: libviews/eventtypeview.cpp:98
+msgctxt "EventTypeView|"
+msgid "Hide Secondary Event Type"
+msgstr "Slēpt sekundāro notikuma tipu"
+
+#: libviews/eventtypeview.cpp:107
+msgctxt "EventTypeView|"
+msgid "Edit Long Name"
+msgstr "Rediģēt garo nosaukumu"
+
+#: libviews/eventtypeview.cpp:108
+msgctxt "EventTypeView|"
+msgid "Edit Short Name"
+msgstr "Rediģēt īso nosaukumu"
+
+#: libviews/eventtypeview.cpp:109
+msgctxt "EventTypeView|"
+msgid "Edit Formula"
+msgstr "Rediģēt formulu"
+
+#: libviews/eventtypeview.cpp:110
+msgctxt "EventTypeView|"
+msgid "Remove"
+msgstr "Noņemt"
+
+#: libviews/eventtypeview.cpp:119
+msgctxt "EventTypeView|"
+msgid "New Event Type..."
+msgstr "Jauns notikuma tips..."
+
+#: libviews/eventtypeview.cpp:154 libviews/eventtypeview.cpp:159
+#, qt-format
+msgctxt "EventTypeView|"
+msgid "New%1"
+msgstr "Jauns%1"
+
+#: libviews/eventtypeview.cpp:160
+#, qt-format
+msgctxt "EventTypeView|"
+msgid "New Event Type %1"
+msgstr "Jauns notikuma tips %1"
+
+#: libviews/functionlistmodel.cpp:45
+msgctxt "FunctionListModel|"
+msgid "Incl."
+msgstr "Iekļ."
+
+#: libviews/functionlistmodel.cpp:46
+msgctxt "FunctionListModel|"
+msgid "Self"
+msgstr "Pašam"
+
+#: libviews/functionlistmodel.cpp:47
+msgctxt "FunctionListModel|"
+msgid "Called"
+msgstr "Izsaukts"
+
+#: libviews/functionlistmodel.cpp:48
+msgctxt "FunctionListModel|"
+msgid "Function"
+msgstr "Funkcija"
+
+#: libviews/functionlistmodel.cpp:49
+msgctxt "FunctionListModel|"
+msgid "Location"
+msgstr "Atrašanās vieta"
+
+#: libviews/functionlistmodel.cpp:89
+#, qt-format
+msgctxt "FunctionListModel|"
+msgid "(%1 function(s) skipped)"
+msgstr "(izlaistas funkcijas: %1)"
+
+#: libviews/functionselection.cpp:87
+msgctxt "FunctionSelection|"
+msgid "Function Profile"
+msgstr "Funkciju profils"
+
+#: libviews/functionselection.cpp:95
+msgctxt "FunctionSelection|"
+msgid "&Search:"
+msgstr "&Meklēt:"
+
+#: libviews/functionselection.cpp:101
+msgctxt "FunctionSelection|"
+msgid "Search Query"
+msgstr "Meklēšanas vaicājums"
+
+#: libviews/functionselection.cpp:116
+msgctxt "FunctionSelection|"
+msgid "Self"
+msgstr "Pašam"
+
+#: libviews/functionselection.cpp:116
+msgctxt "FunctionSelection|"
+msgid "Group"
+msgstr "Grupa"
+
+#: libviews/functionselection.cpp:159 libviews/functionselection.cpp:504
+msgctxt "FunctionSelection|"
+msgid "(No Grouping)"
+msgstr "(bez grupēšanas)"
+
+#: libviews/functionselection.cpp:209
+msgctxt "FunctionSelection|"
+msgid ""
+"<b>The Flat Profile</b><p>The flat profile contains a group and a function "
+"selection list. The group list contains all groups where costs are spent in, "
+"depending on the chosen group type. The group list is hidden when group type "
+"'Function' is selected.</p><p>The function list contains the functions of "
+"the selected group (or all for 'Function' group type), ordered by the costs "
+"spent therein. Functions with costs less than 1% are hidden on default.</p>"
+msgstr ""
+"<b>Plakanais profils</b><p>Plakanais profils satur grupu un funkciju izvēles "
+"sarakstu. Grupu saraksts satur visas grupas, kurās radušās izmaksas, "
+"atkarībā no izvēlētā grupas tipa. Grupu saraksts ir paslēpts, ja izvēlēts "
+"grupas tips „Funkcija“.</p><p>Funkciju saraksts satur izvēlētās grupas "
+"funkcijas (vai visas, ja grupas tips ir „Funkcija“), sakārtotas pēc tajās "
+"radušajām izmaksām. Funkcijas ar izmaksām zem 1% pēc noklusējuma ir "
+"paslēptas.</p>"
+
+#: libviews/functionselection.cpp:287
+#, qt-format
+msgctxt "FunctionSelection|"
+msgid "Go to '%1'"
+msgstr "Iet uz „%1“"
+
+#: libviews/functionselection.cpp:297 libviews/functionselection.cpp:317
+msgctxt "FunctionSelection|"
+msgid "Grouping"
+msgstr "Grupēšana"
+
+#: libviews/functionselection.cpp:353
+msgctxt "FunctionSelection|"
+msgid "No Grouping"
+msgstr "Bez grupēšanas"
+
+#: libviews/instritem.cpp:114 libviews/sourceitem.cpp:94
+#, qt-format
+msgctxt "QObject|"
+msgid "Active call to '%1'"
+msgstr "Aktīvs izsaukums uz „%1“"
+
+#: libviews/instritem.cpp:116 libviews/sourceitem.cpp:96
+#, qt-format
+msgctxt "QObject|"
+msgid "Call to '%1'"
+msgstr "Izsaukums uz „%1“"
+
+#: libviews/instritem.cpp:122 libviews/sourceitem.cpp:100
+#, qt-format
+msgctxt "QObject|"
+msgid "%n call(s) to '%2'"
+msgid_plural "%n call(s) to '%2'"
+msgstr[0] "%n izsaukums uz „%2“"
+msgstr[1] "%n izsaukumi uz „%2“"
+msgstr[2] "%n izsaukumu uz „%2“"
+
+#: libviews/instritem.cpp:155
+#, qt-format
+msgctxt "QObject|"
+msgid "Jump %1 of %2 times to 0x%3"
+msgstr "Lēciens %1 no %2 reizēm uz 0x%3"
+
+#: libviews/instritem.cpp:160
+#, qt-format
+msgctxt "QObject|"
+msgid "Jump %1 times to 0x%2"
+msgstr "Lēciens %1 reizes uz 0x%2"
+
+#: libviews/instritem.cpp:201 libviews/sourceitem.cpp:184
+msgctxt "QObject|"
+msgid "(cycle)"
+msgstr "(cikls)"
+
+#: libviews/instrview.cpp:193
+msgctxt "InstrView|"
+msgid "#"
+msgstr "#"
+
+#: libviews/instrview.cpp:194
+msgctxt "InstrView|"
+msgid "Cost"
+msgstr "Izmaksas"
+
+#: libviews/instrview.cpp:195
+msgctxt "InstrView|"
+msgid "Cost 2"
+msgstr "Izmaksas 2"
+
+#: libviews/instrview.cpp:197
+msgctxt "InstrView|"
+msgid "Hex"
+msgstr "Hex"
+
+#: libviews/instrview.cpp:199
+msgctxt "InstrView|"
+msgid "Assembly Instructions"
+msgstr "Asamblera instrukcijas"
+
+#: libviews/instrview.cpp:200
+msgctxt "InstrView|"
+msgid "Source Position"
+msgstr "Pozīcija pirmkodā"
+
+#: libviews/instrview.cpp:236
+msgctxt "InstrView|"
+msgid ""
+"<b>Annotated Machine Code</b><p>The annotated machine code list shows the "
+"assembly instructions of the current selected function together with (self) "
+"cost spent while executing an instruction. If this is a call instruction, "
+"lines with details on the call happening are inserted into the source: the "
+"cost spent inside of the call, the number of calls happening, and the call "
+"destination.</p><p>The machine code shown is generated with the 'objdump' "
+"utility from the 'binutils' package.</p><p>Select a line with call "
+"information to make the destination function of this call current.</p>"
+msgstr ""
+"<b>Anotēts mašīnkods</b><p>Anotētā mašīnkoda saraksts rāda pašlaik izvēlētās "
+"funkcijas asamblera instrukcijas kopā ar (pašu) izmaksām, kas radušās, "
+"izpildot instrukciju. Ja tā ir izsaukuma instrukcija, kodā tiek ievietotas "
+"rindas ar sīkāku informāciju par notikušo izsaukumu: izsaukumā radušās "
+"izmaksas, notikušo izsaukumu skaits un izsaukuma galamērķis.</"
+"p><p>Parādītais mašīnkods ir ģenerēts ar utilītu „objdump“ no pakotnes "
+"„binutils“.</p><p>Izvēlieties rindu ar izsaukuma informāciju, lai šī "
+"izsaukuma galamērķa funkcija kļūtu par pašreizējo.</p>"
+
+#: libviews/instrview.cpp:265
+#, qt-format
+msgctxt "InstrView|"
+msgid "Go to '%1'"
+msgstr "Iet uz „%1“"
+
+#: libviews/instrview.cpp:270
+#, qt-format
+msgctxt "InstrView|"
+msgid "Go to Address %1"
+msgstr "Iet uz adresi %1"
+
+#: libviews/instrview.cpp:282
+msgctxt "InstrView|"
+msgid "Hex Code"
+msgstr "Heksadecimālais kods"
+
+#: libviews/instrview.cpp:290
+msgctxt "InstrView|"
+msgid "Intel Syntax"
+msgstr "Intel sintakse"
+
+#: libviews/instrview.cpp:585
+msgctxt "InstrView|"
+msgid "There is no instruction info in the profile data file."
+msgstr "Profila datu datnē nav informācijas par instrukcijām."
+
+#: libviews/instrview.cpp:587
+msgctxt "InstrView|"
+msgid "Tip: For Callgrind, rerun with option"
+msgstr "Padoms: Callgrind gadījumā izpildiet vēlreiz ar opciju"
+
+#: libviews/instrview.cpp:588
+msgctxt "InstrView|"
+msgid "      --dump-instr=yes"
+msgstr "      --dump-instr=yes"
+
+#: libviews/instrview.cpp:589
+msgctxt "InstrView|"
+msgid "To see (conditional) jumps, additionally specify"
+msgstr "Lai redzētu (nosacījuma) lēcienus, papildus norādiet"
+
+#: libviews/instrview.cpp:590
+msgctxt "InstrView|"
+msgid "      --collect-jumps=yes"
+msgstr "      --collect-jumps=yes"
+
+#: libviews/instrview.cpp:839
+msgctxt "InstrView|"
+msgid "For annotated machine code, the following object file is needed:"
+msgstr "Anotētam mašīnkodam vajadzīga šī objekta datne:"
+
+#: libviews/instrview.cpp:844
+msgctxt "InstrView|"
+msgid "This file can not be found."
+msgstr "Šo datni nevar atrast."
+
+#: libviews/instrview.cpp:847
+msgctxt "InstrView|"
+msgid "If cross-compiled, set SYSROOT variable."
+msgstr "Ja kompilēts šķērskompilācijā, iestatiet mainīgo SYSROOT."
+
+#: libviews/instrview.cpp:872
+msgctxt "InstrView|"
+msgid "There is an error trying to execute the command"
+msgstr "Mēģinot izpildīt komandu, radās kļūda"
+
+#: libviews/instrview.cpp:876 libviews/instrview.cpp:1172
+msgctxt "InstrView|"
+msgid "Check that you have installed 'objdump'."
+msgstr "Pārbaudiet, vai ir instalēts „objdump“."
+
+#: libviews/instrview.cpp:878 libviews/instrview.cpp:1174
+msgctxt "InstrView|"
+msgid "This utility can be found in the 'binutils' package."
+msgstr "Šī utilīta atrodama pakotnē „binutils“."
+
+#: libviews/instrview.cpp:980
+msgctxt "InstrView|"
+msgid "(No Instruction)"
+msgstr "(nav instrukcijas)"
+
+#: libviews/instrview.cpp:1148
+#, qt-format
+msgctxt "InstrView|"
+msgid "There are %n cost line(s) without machine code."
+msgid_plural "There are %n cost line(s) without machine code."
+msgstr[0] "Ir %n izmaksu rinda bez mašīnkoda."
+msgstr[1] "Ir %n izmaksu rindas bez mašīnkoda."
+msgstr[2] "Ir %n izmaksu rindu bez mašīnkoda."
+
+#: libviews/instrview.cpp:1150
+msgctxt "InstrView|"
+msgid "This happens because the code of"
+msgstr "Tas notiek tāpēc, ka kods"
+
+#: libviews/instrview.cpp:1153
+msgctxt "InstrView|"
+msgid "does not seem to match the profile data file."
+msgstr "šķiet, neatbilst profila datu datnei."
+
+#: libviews/instrview.cpp:1156
+msgctxt "InstrView|"
+msgid "Are you using an old profile data file or is the above mentioned"
+msgstr "Vai izmantojat vecu profila datu datni, vai arī iepriekš minētais"
+
+#: libviews/instrview.cpp:1158
+msgctxt "InstrView|"
+msgid "ELF object from an updated installation/another machine?"
+msgstr "ELF objekts ir no atjauninātas instalācijas/cita datora?"
+
+#: libviews/instrview.cpp:1166
+msgctxt "InstrView|"
+msgid "There seems to be an error trying to execute the command"
+msgstr "Šķiet, mēģinot izpildīt komandu, radās kļūda"
+
+#: libviews/instrview.cpp:1170
+msgctxt "InstrView|"
+msgid "Check that the ELF object used in the command exists."
+msgstr "Pārbaudiet, vai komandā izmantotais ELF objekts pastāv."
+
+#: libviews/partgraph.cpp:155
+#, qt-format
+msgctxt "QObject|"
+msgid "Profile Part %1"
+msgstr "Profila daļa %1"
+
+#: libviews/partgraph.cpp:212
+msgctxt "QObject|"
+msgid "(no trace)"
+msgstr "(nav trases)"
+
+#: libviews/partgraph.cpp:215
+msgctxt "QObject|"
+msgid "(no part)"
+msgstr "(nav daļas)"
+
+#: libviews/partlistitem.cpp:39
+msgctxt "QObject|"
+msgid "(none)"
+msgstr "(nav)"
+
+#: libviews/partselection.cpp:48
+msgctxt "PartSelection|"
+msgid "Parts Overview"
+msgstr "Daļu pārskats"
+
+#: libviews/partselection.cpp:61
+msgctxt "PartSelection|A thing's name"
+msgid "Name"
+msgstr "Nosaukums"
+
+#: libviews/partselection.cpp:62
+msgctxt "PartSelection|"
+msgid "Cost"
+msgstr "Izmaksas"
+
+#: libviews/partselection.cpp:69
+msgctxt "PartSelection|"
+msgid "(no trace parts)"
+msgstr "(nav trases daļu)"
+
+#: libviews/partselection.cpp:96
+msgctxt "PartSelection|"
+msgid ""
+"<b>The Parts Overview</b><p>A trace consists of multiple trace parts when "
+"there are several profile data files from one profile run. The Trace Part "
+"Overview dockable shows these, horizontally ordered in execution time; the "
+"rectangle sizes are proportional to the total cost spent in the parts. You "
+"can select one or several parts to constrain all costs shown to these parts "
+"only.</p><p>The parts are further subdivided: there is a partitioning and an "
+"callee split mode: <ul><li>Partitioning: You see the partitioning into "
+"groups for a trace part, according to the group type selected. E.g. if ELF "
+"object groups are selected, you see colored rectangles for each used ELF "
+"object (shared library or executable), sized according to the cost spent "
+"therein.</li><li>Callee: A rectangle showing the inclusive cost of the "
+"current selected function in the trace part is shown. This is split up into "
+"smaller rectangles to show the costs of its callees.</li></ul></p>"
+msgstr ""
+"<b>Daļu pārskats</b><p>Trase sastāv no vairākām trases daļām, ja vienai "
+"profilēšanas izpildei ir vairākas profila datu datnes. Trases daļu pārskata "
+"panelis rāda tās horizontāli sakārtotas pēc izpildes laika; taisnstūru "
+"izmēri ir proporcionāli daļās radušajām kopējām izmaksām. Var izvēlēties "
+"vienu vai vairākas daļas, lai visas parādītās izmaksas ierobežotu tikai ar "
+"šīm daļām.</p><p>Daļas tiek tālāk sadalītas: ir nodalīšanas un izsaukto "
+"sadalīšanas režīms: <ul><li>Nodalīšana: redzams trases daļas sadalījums "
+"grupās atbilstoši izvēlētajam grupas tipam. Piem., ja izvēlētas ELF objektu "
+"grupas, redzami krāsaini taisnstūri katram izmantotajam ELF objektam "
+"(koplietojamai bibliotēkai vai izpildāmajai datnei), kuru izmērs atbilst "
+"tajā radušajām izmaksām.</li><li>Izsauktie: tiek rādīts taisnstūris ar "
+"pašlaik izvēlētās funkcijas iekļaujošajām izmaksām trases daļā. Tas ir "
+"sadalīts mazākos taisnstūros, kas rāda tās izsaukto izmaksas.</li></ul></p>"
+
+#: libviews/partselection.cpp:231
+#, qt-format
+msgctxt "PartSelection|"
+msgid "Profile Part Overview: Current is '%1'"
+msgstr "Profila daļu pārskats: pašreizējā ir „%1“"
+
+#: libviews/partselection.cpp:337
+#, qt-format
+msgctxt "PartSelection|"
+msgid "Deselect '%1'"
+msgstr "Atcelt „%1“ izvēli"
+
+#: libviews/partselection.cpp:339
+#, qt-format
+msgctxt "PartSelection|"
+msgid "Select '%1'"
+msgstr "Izvēlēties „%1“"
+
+#: libviews/partselection.cpp:344
+msgctxt "PartSelection|"
+msgid "Select All Parts"
+msgstr "Izvēlēties visas daļas"
+
+#: libviews/partselection.cpp:345
+msgctxt "PartSelection|"
+msgid "Visible Parts"
+msgstr "Redzamās daļas"
+
+#: libviews/partselection.cpp:346
+msgctxt "PartSelection|"
+msgid "Hide Selected Parts"
+msgstr "Slēpt izvēlētās daļas"
+
+#: libviews/partselection.cpp:347
+msgctxt "PartSelection|"
+msgid "Show Hidden Parts"
+msgstr "Rādīt slēptās daļas"
+
+#: libviews/partselection.cpp:361
+#, qt-format
+msgctxt "PartSelection|"
+msgid "Go to '%1'"
+msgstr "Iet uz „%1“"
+
+#: libviews/partselection.cpp:370
+msgctxt "PartSelection|"
+msgid "Visualization"
+msgstr "Vizualizācija"
+
+#: libviews/partselection.cpp:371
+msgctxt "PartSelection|"
+msgid "Partitioning Mode"
+msgstr "Nodalīšanas režīms"
+
+#: libviews/partselection.cpp:373
+msgctxt "PartSelection|"
+msgid "Zoom Function"
+msgstr "Tālummaiņas funkcija"
+
+#: libviews/partselection.cpp:375
+msgctxt "PartSelection|"
+msgid "Show Direct Calls"
+msgstr "Rādīt tiešos izsaukumus"
+
+#: libviews/partselection.cpp:376
+msgctxt "PartSelection|"
+msgid "Increment Shown Call Levels"
+msgstr "Palielināt rādīto izsaukumu līmeņu skaitu"
+
+#: libviews/partselection.cpp:377
+msgctxt "PartSelection|"
+msgid "Diagram Mode"
+msgstr "Diagrammas režīms"
+
+#: libviews/partselection.cpp:392
+msgctxt "PartSelection|"
+msgid "Draw Names"
+msgstr "Zīmēt nosaukumus"
+
+#: libviews/partselection.cpp:394
+msgctxt "PartSelection|"
+msgid "Draw Costs"
+msgstr "Zīmēt izmaksas"
+
+#: libviews/partselection.cpp:396
+msgctxt "PartSelection|"
+msgid "Ignore Proportions"
+msgstr "Ignorēt proporcijas"
+
+#: libviews/partselection.cpp:398
+msgctxt "PartSelection|"
+msgid "Allow Rotation"
+msgstr "Atļaut pagriešanu"
+
+#: libviews/partselection.cpp:400
+msgctxt "PartSelection|"
+msgid "Draw Frames"
+msgstr "Zīmēt rāmjus"
+
+#: libviews/partselection.cpp:414
+msgctxt "PartSelection|"
+msgid "Hide Info"
+msgstr "Slēpt informāciju"
+
+#: libviews/partselection.cpp:414
+msgctxt "PartSelection|"
+msgid "Show Info"
+msgstr "Rādīt informāciju"
+
+#: libviews/partselection.cpp:562
+msgctxt "PartSelection|"
+msgid "(no trace loaded)"
+msgstr "(nav ielādēta trase)"
+
+#: libviews/partview.cpp:37
+msgctxt "PartView|"
+msgid "Profile Part"
+msgstr "Profila daļa"
+
+#: libviews/partview.cpp:38
+msgctxt "PartView|"
+msgid "Incl."
+msgstr "Iekļ."
+
+#: libviews/partview.cpp:39
+msgctxt "PartView|"
+msgid "Self"
+msgstr "Pašam"
+
+#: libviews/partview.cpp:40
+msgctxt "PartView|"
+msgid "Called"
+msgstr "Izsaukts"
+
+#: libviews/partview.cpp:41
+msgctxt "PartView|"
+msgid "Comment"
+msgstr "Komentārs"
+
+#: libviews/partview.cpp:68
+msgctxt "PartView|"
+msgid ""
+"<b>Trace Part List</b><p>This list shows all trace parts of the loaded "
+"trace. For each part, the self/inclusive cost of the current selected "
+"function, spent in the part, is shown; percentage costs are always relative "
+"to the total cost <em>of the part</em> (not to the whole trace as in the "
+"Trace Part Overview). Also shown are the calls happening to/from the current "
+"function inside of the trace part.</p><p>By choosing one or more trace parts "
+"from the list, the costs shown all over KCachegrind will only be the ones "
+"spent in the selected part(s). If no list selection is shown, in fact all "
+"trace parts are selected implicitly.</p><p>This is a multi-selection list. "
+"You can select ranges by dragging the mouse or use SHIFT/CTRL modifiers. "
+"Selection/Deselection of trace parts can also be done by using the Trace "
+"Part Overview Dockable. This one also supports multiple selection.</"
+"p><p>Note that the list is hidden if only one trace part is loaded.</p>"
+msgstr ""
+"<b>Trases daļu saraksts</b><p>Šis saraksts rāda visas ielādētās trases "
+"daļas. Katrai daļai tiek rādītas pašlaik izvēlētās funkcijas daļā radušās "
+"pašizmaksas/iekļaujošās izmaksas; procentuālās izmaksas vienmēr ir relatīvas "
+"pret <em>daļas</em> kopējām izmaksām (nevis pret visu trasi kā trases daļu "
+"pārskatā). Tiek rādīti arī izsaukumi uz/no pašreizējās funkcijas trases daļā."
+"</p><p>Izvēloties no saraksta vienu vai vairākas trases daļas, visā "
+"KCachegrind rādītās izmaksas būs tikai tās, kas radušās izvēlētajās daļās. "
+"Ja saraksta izvēle nav redzama, patiesībā netieši ir izvēlētas visas trases "
+"daļas.</p><p>Šis ir vairākizvēles saraksts. Diapazonus var izvēlēties, "
+"velkot peli vai izmantojot modificētājtaustiņus SHIFT/CTRL. Trases daļu "
+"izvēli/izvēles atcelšanu var veikt arī trases daļu pārskata panelī. Arī tas "
+"atbalsta vairākizvēli.</p><p>Ņemiet vērā, ka saraksts ir paslēpts, ja "
+"ielādēta tikai viena trases daļa.</p>"
+
+#: libviews/sourceitem.cpp:141
+#, qt-format
+msgctxt "QObject|"
+msgid "Jump %1 of %2 times to %3"
+msgstr "Lēciens %1 no %2 reizēm uz %3"
+
+#: libviews/sourceitem.cpp:146
+#, qt-format
+msgctxt "QObject|"
+msgid "Jump %1 times to %2"
+msgstr "Lēciens %1 reizes uz %2"
+
+#: libviews/sourceview.cpp:51
+msgctxt "SourceView|"
+msgid "#"
+msgstr "#"
+
+#: libviews/sourceview.cpp:52
+msgctxt "SourceView|"
+msgid "Cost"
+msgstr "Izmaksas"
+
+#: libviews/sourceview.cpp:53
+msgctxt "SourceView|"
+msgid "Cost 2"
+msgstr "Izmaksas 2"
+
+#: libviews/sourceview.cpp:55
+msgctxt "SourceView|"
+msgid "Source"
+msgstr "Pirmkods"
+
+#: libviews/sourceview.cpp:83
+msgctxt "SourceView|"
+msgid ""
+"<b>Annotated Source</b><p>The annotated source list shows the source lines "
+"of the current selected function together with (self) cost spent while "
+"executing the code of this source line. If there was a call in a source "
+"line, lines with details on the call happening are inserted into the source: "
+"the cost spent inside of the call, the number of calls happening, and the "
+"call destination.</p><p>Select a inserted call information line to make the "
+"destination function current.</p>"
+msgstr ""
+"<b>Anotēts pirmkods</b><p>Anotētā pirmkoda saraksts rāda pašlaik izvēlētās "
+"funkcijas pirmkoda rindas kopā ar (pašu) izmaksām, kas radušās, izpildot šīs "
+"pirmkoda rindas kodu. Ja pirmkoda rindā bija izsaukums, pirmkodā tiek "
+"ievietotas rindas ar sīkāku informāciju par notikušo izsaukumu: izsaukumā "
+"radušās izmaksas, notikušo izsaukumu skaits un izsaukuma galamērķis.</"
+"p><p>Izvēlieties ievietotu izsaukuma informācijas rindu, lai galamērķa "
+"funkcija kļūtu par pašreizējo.</p>"
+
+#: libviews/sourceview.cpp:110
+#, qt-format
+msgctxt "SourceView|"
+msgid "Go to '%1'"
+msgstr "Iet uz „%1“"
+
+#: libviews/sourceview.cpp:115
+#, qt-format
+msgctxt "SourceView|"
+msgid "Go to Line %1"
+msgstr "Iet uz %1. rindu"
+
+#: libviews/sourceview.cpp:627
+msgctxt "SourceView|"
+msgid "There is no cost of current selected type associated"
+msgstr "Ar nevienu šīs funkcijas pirmkoda rindu datnē"
+
+#: libviews/sourceview.cpp:629
+msgctxt "SourceView|"
+msgid "with any source line of this function in file"
+msgstr "nav saistītas pašlaik izvēlētā tipa izmaksas"
+
+#: libviews/sourceview.cpp:633
+msgctxt "SourceView|"
+msgid "Thus, no annotated source can be shown."
+msgstr "Tāpēc anotētu pirmkodu nevar parādīt."
+
+#: libviews/sourceview.cpp:658
+#, qt-format
+msgctxt "SourceView|"
+msgid "--- From '%1' ---"
+msgstr "--- No „%1“ ---"
+
+#: libviews/sourceview.cpp:663
+#, qt-format
+msgctxt "SourceView|"
+msgid "--- Inlined from '%1' ---"
+msgstr "--- Iekļauts no „%1“ ---"
+
+#: libviews/sourceview.cpp:664
+msgctxt "SourceView|"
+msgid "--- Inlined from unknown source ---"
+msgstr "--- Iekļauts no nezināma pirmkoda ---"
+
+#: libviews/sourceview.cpp:669
+msgctxt "SourceView|"
+msgid "There is no source available for the following function:"
+msgstr "Šai funkcijai nav pieejams pirmkods:"
+
+#: libviews/sourceview.cpp:674
+msgctxt "SourceView|"
+msgid "This is because no debug information is present."
+msgstr "Tas ir tāpēc, ka nav atkļūdošanas informācijas."
+
+#: libviews/sourceview.cpp:676
+msgctxt "SourceView|"
+msgid "Recompile source and redo the profile run."
+msgstr "Kompilējiet pirmkodu no jauna un atkārtojiet profilēšanu."
+
+#: libviews/sourceview.cpp:679
+msgctxt "SourceView|"
+msgid "The function is located in this ELF object:"
+msgstr "Funkcija atrodas šajā ELF objektā:"
+
+#: libviews/sourceview.cpp:687
+msgctxt "SourceView|"
+msgid "This is because its source file cannot be found:"
+msgstr "Tas ir tāpēc, ka nevar atrast tās pirmkoda datni:"
+
+#: libviews/sourceview.cpp:691
+msgctxt "SourceView|"
+msgid "Add the folder of this file to the source folder list."
+msgstr "Pievienojiet šīs datnes mapi pirmkoda mapju sarakstam."
+
+#: libviews/sourceview.cpp:693
+msgctxt "SourceView|"
+msgid "The list can be found in the configuration dialog."
+msgstr "Saraksts atrodams konfigurācijas dialoglodziņā."
+
+#: libviews/stackselection.cpp:36
+msgctxt "StackSelection|"
+msgid "Stack Selection"
+msgstr "Steka izvēle"
+
+#: libviews/stackselection.cpp:44
+msgctxt "StackSelection|"
+msgid "Cost"
+msgstr "Izmaksas"
+
+#: libviews/stackselection.cpp:45
+msgctxt "StackSelection|"
+msgid "Cost2"
+msgstr "Izmaksas2"
+
+#: libviews/stackselection.cpp:46
+msgctxt "StackSelection|"
+msgid "Calls"
+msgstr "Izsaukumi"
+
+#: libviews/stackselection.cpp:47
+msgctxt "StackSelection|"
+msgid "Function"
+msgstr "Funkcija"
+
+#: libviews/tabview.cpp:104
+msgctxt "TabBar|"
+msgid "Move to Top"
+msgstr "Pārvietot uz augšu"
+
+#: libviews/tabview.cpp:105
+msgctxt "TabBar|Move to Top"
+msgid "Top"
+msgstr "Augšā"
+
+#: libviews/tabview.cpp:108
+msgctxt "TabBar|"
+msgid "Move to Right"
+msgstr "Pārvietot pa labi"
+
+#: libviews/tabview.cpp:109
+msgctxt "TabBar|Move to Right"
+msgid "Right"
+msgstr "Pa labi"
+
+#: libviews/tabview.cpp:112
+msgctxt "TabBar|"
+msgid "Move to Bottom"
+msgstr "Pārvietot uz apakšu"
+
+#: libviews/tabview.cpp:113
+msgctxt "TabBar|Move to Bottom"
+msgid "Bottom"
+msgstr "Apakšā"
+
+#: libviews/tabview.cpp:116
+msgctxt "TabBar|"
+msgid "Move to Bottom Left"
+msgstr "Pārvietot uz apakšu pa kreisi"
+
+#: libviews/tabview.cpp:117
+msgctxt "TabBar|Move to Bottom Left"
+msgid "Bottom Left"
+msgstr "Apakšā pa kreisi"
+
+#: libviews/tabview.cpp:119
+msgctxt "TabBar|"
+msgid "Move Area To"
+msgstr "Pārvietot apgabalu uz"
+
+#: libviews/tabview.cpp:122
+msgctxt "TabBar|"
+msgid "Hide This Tab"
+msgstr "Slēpt šo cilni"
+
+#: libviews/tabview.cpp:123
+msgctxt "TabBar|"
+msgid "Hide Area"
+msgstr "Slēpt apgabalu"
+
+#: libviews/tabview.cpp:132
+msgctxt "TabBar|Show on Top"
+msgid "Top"
+msgstr "Augšā"
+
+#: libviews/tabview.cpp:133
+msgctxt "TabBar|Show on Right"
+msgid "Right"
+msgstr "Pa labi"
+
+#: libviews/tabview.cpp:134
+msgctxt "TabBar|Show on Bottom"
+msgid "Bottom"
+msgstr "Apakšā"
+
+#: libviews/tabview.cpp:135
+msgctxt "TabBar|Show on Bottom Left"
+msgid "Bottom Left"
+msgstr "Apakšā pa kreisi"
+
+#: libviews/tabview.cpp:136
+msgctxt "TabBar|"
+msgid "Show Hidden On"
+msgstr "Rādīt slēpto"
+
+#: libviews/tabview.cpp:309 libviews/tabview.cpp:311 libviews/tabview.cpp:730
+msgctxt "TabView|"
+msgid "(No profile data file loaded)"
+msgstr "(nav ielādēta profila datu datne)"
+
+#: libviews/tabview.cpp:371
+msgctxt "TabView|"
+msgid "Types"
+msgstr "Tipi"
+
+#: libviews/tabview.cpp:374
+msgctxt "TabView|"
+msgid "Callers"
+msgstr "Izsaucēji"
+
+#: libviews/tabview.cpp:375
+msgctxt "TabView|"
+msgid "All Callers"
+msgstr "Visi izsaucēji"
+
+#: libviews/tabview.cpp:376
+msgctxt "TabView|"
+msgid "Callee Map"
+msgstr "Izsaukto karte"
+
+#: libviews/tabview.cpp:379
+msgctxt "TabView|"
+msgid "Source Code"
+msgstr "Pirmkods"
+
+#: libviews/tabview.cpp:380
+msgctxt "TabView|"
+msgid "Control Flow Graph"
+msgstr "Vadības plūsmas grafs"
+
+#: libviews/tabview.cpp:383
+msgctxt "TabView|"
+msgid "Parts"
+msgstr "Daļas"
+
+#: libviews/tabview.cpp:384
+msgctxt "TabView|"
+msgid "Callees"
+msgstr "Izsauktie"
+
+#: libviews/tabview.cpp:385
+msgctxt "TabView|"
+msgid "Call Graph"
+msgstr "Izsaukumu grafs"
+
+#: libviews/tabview.cpp:388
+msgctxt "TabView|"
+msgid "All Callees"
+msgstr "Visi izsauktie"
+
+#: libviews/tabview.cpp:389
+msgctxt "TabView|"
+msgid "Caller Map"
+msgstr "Izsaucēju karte"
+
+#: libviews/tabview.cpp:392
+msgctxt "TabView|"
+msgid "Machine Code"
+msgstr "Mašīnkods"
+
+#: libviews/tabview.cpp:646
+msgctxt "TabView|"
+msgid ""
+"<b>Information Tabs</b><p>This widget shows information for the currently "
+"selected function in different tabs: <ul><li>The Costs tab shows a list of "
+"available event types and the inclusive and self-costs related to these "
+"types.</li><li>The Parts tab shows a list of trace parts if the trace "
+"consists of more than one part (otherwise, this tab is hidden). The cost of "
+"the selected function spent in the different parts together with the calls "
+"happening is shown.</li><li>The Call Lists tab shows direct callers and "
+"callees of the function in more detail.</li><li>The Coverage tab shows the "
+"same as the Call Lists tab, but also shows indirect callers and callees, not "
+"just direct ones.</li><li>The Call Graph tab shows a graphical visualization "
+"of the calls made by this function.</li><li>The Source Code tab presents "
+"annotated source code if debugging information and the source file are "
+"available.</li><li>The Machine Code tab presents annotated assembly "
+"instructions if profile information at instruction level is available.</li></"
+"ul>For more information, see the <em>What's This?</em> help of the "
+"corresponding tab widget.</p>"
+msgstr ""
+"<b>Informācijas cilnes</b><p>Šis logrīks rāda informāciju par pašlaik "
+"izvēlēto funkciju dažādās cilnēs: <ul><li>Cilne „Izmaksas“ rāda pieejamo "
+"notikumu tipu sarakstu un ar šiem tipiem saistītās iekļaujošās izmaksas un "
+"pašizmaksas.</li><li>Cilne „Daļas“ rāda trases daļu sarakstu, ja trase "
+"sastāv no vairāk nekā vienas daļas (citādi šī cilne ir paslēpta). Tiek "
+"rādītas izvēlētās funkcijas dažādās daļās radušās izmaksas kopā ar "
+"notikušajiem izsaukumiem.</li><li>Cilne „Izsaukumu saraksti“ detalizētāk "
+"rāda funkcijas tiešos izsaucējus un izsauktos.</li><li>Cilne „Pārklājums“ "
+"rāda to pašu, ko cilne „Izsaukumu saraksti“, taču rāda arī netiešos "
+"izsaucējus un izsauktos, ne tikai tiešos.</li><li>Cilne „Izsaukumu grafs“ "
+"rāda šīs funkcijas veikto izsaukumu grafisku vizualizāciju.</li><li>Cilne "
+"„Pirmkods“ rāda anotētu pirmkodu, ja ir pieejama atkļūdošanas informācija un "
+"pirmkoda datne.</li><li>Cilne „Mašīnkods“ rāda anotētas asamblera "
+"instrukcijas, ja ir pieejama profila informācija instrukciju līmenī.</li></"
+"ul>Sīkāka informācija pieejama attiecīgās cilnes logrīka palīdzībā <em>Kas "
+"tas ir?</em>.</p>"
+
+#: libviews/tabview.cpp:731
+msgctxt "TabView|"
+msgid "(No function selected)"
+msgstr "(nav izvēlēta funkcija)"
+
+#: libviews/traceitemview.cpp:67
+msgctxt "QObject|"
+msgid "No description available"
+msgstr "Apraksts nav pieejams"
+
+#: libviews/treemap.cpp:1335
+#, qt-format
+msgctxt "TreeMapWidget|"
+msgid "Text %1"
+msgstr "Teksts %1"
+
+#: libviews/treemap.cpp:2860
+msgctxt "TreeMapWidget|"
+msgid "Recursive Bisection"
+msgstr "Rekursīva bisekcija"
+
+#: libviews/treemap.cpp:2861
+msgctxt "TreeMapWidget|"
+msgid "Columns"
+msgstr "Kolonnas"
+
+#: libviews/treemap.cpp:2862
+msgctxt "TreeMapWidget|"
+msgid "Rows"
+msgstr "Rindas"
+
+#: libviews/treemap.cpp:2863
+msgctxt "TreeMapWidget|"
+msgid "Always Best"
+msgstr "Vienmēr labākais"
+
+#: libviews/treemap.cpp:2864
+msgctxt "TreeMapWidget|"
+msgid "Best"
+msgstr "Labākais"
+
+#: libviews/treemap.cpp:2865
+msgctxt "TreeMapWidget|"
+msgid "Alternate (V)"
+msgstr "Mainīgi (V)"
+
+#: libviews/treemap.cpp:2866
+msgctxt "TreeMapWidget|"
+msgid "Alternate (H)"
+msgstr "Mainīgi (H)"
+
+#: libviews/treemap.cpp:2867
+msgctxt "TreeMapWidget|"
+msgid "Horizontal"
+msgstr "Horizontāli"
+
+#: libviews/treemap.cpp:2868
+msgctxt "TreeMapWidget|"
+msgid "Vertical"
+msgstr "Vertikāli"
